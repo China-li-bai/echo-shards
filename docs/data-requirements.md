@@ -29,9 +29,9 @@
 | **A. 内容层** ||||| ||||| ||||| | ---- |
 | A1 | lemma 列表（规范形） | 词库主索引；排频级；去重 | NGSL-S 1.2 `.txt` / lemmatized CSV | **MVP 已采 721** |
 | A2 | 词形变体（屈折/缩略） | 形界识别、输入匹配、例句对齐 | NGSL-S lemmatized CSV | **MVP 已采**（forms） |
-| A3 | 义项 gloss_zh | 义界闪卡、中文对照 | 自研 enrichment（人工/审校管线） | **样例 50**；余 pending |
-| A4 | phonetic_text（IPA 等文字） | 音界文字轮；**无音频** | 自研 enrichment | **样例 50**；余 pending |
-| A5 | 例句中英 | 语境检索、Quest 素材 | 自研；可后接语料授权 | **样例 50**；余下一步 |
+| A3 | 义项 gloss_zh | 义界闪卡、中文对照 | 人工 enrichment（频序 1–100）+ ECDICT MIT（其余） | 词典导入后仍禁止模型填空 |
+| A4 | phonetic_text（IPA 等文字） | 音界文字轮；**无音频** | 同上 | 无 IPA 的 ECDICT 行保持 pending |
+| A5 | 例句中英 | 语境检索、Quest 素材 | 人工例句；词典行用 NGSL 上游英义 | 不新写中文例句 |
 | A6 | 搭配 collocations | 产出提示、干扰项 | 自研 / 授权搭配表 | 样例；批量下一步 |
 | A7 | 话题标签 topic_tags | Session / Quest 选题 | 规则标注 + 编辑 | MVP 粗标 `spoken-mvp` |
 | A8 | 频级 / rank | 引入顺序、负荷控制 | NGSL-S 频序 | **已采** |
@@ -70,7 +70,7 @@
 
 ```
 content/packs/ngsl-s-1.2/     ← 官方词表 + NOTICE + CITATION（CC BY-SA 4.0）
-content/lexemes/*.json        ← 自研 enrichment / seed（引用词表；自有版权）
+content/lexemes/*.json        ← 人工 enrichment + ECDICT MIT 摘录（见 NOTICE-ECDICT）
 content/quests/               ← 自研 Quest（可引用 lemma id）
 ```
 
@@ -85,7 +85,7 @@ content/quests/               ← 自研 Quest（可引用 lemma id）
 | NGSL-S 1.2 原始文件 | ✅ `content/packs/ngsl-s-1.2/` |
 | 导入脚本 | ✅ `scripts/import-ngsl-s.ts` |
 | lemma / sense / forms 种子 | ✅ 721 lemmas，2354 forms |
-| 中英义·音标·例句 | ✅ 前 50 ready；671 pending |
+| 中英义·音标·例句 | ✅ 频序 1–100 人工；其余走 ECDICT MIT（缺字段仍 pending） |
 | 批量 enrichment 管线 | ✅ scaffold：`enrichment:validate` / `queue` / `merge` + `/enrichment`（审校，不幻觉） |
 
 导入命令：

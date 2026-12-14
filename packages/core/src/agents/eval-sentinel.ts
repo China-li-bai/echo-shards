@@ -187,9 +187,6 @@ export class EvalSentinel {
       if (catalogStats.lemmas !== 721) {
         failures.push(`721 policy: lemmas ${catalogStats.lemmas} !== 721`);
       }
-      if (catalogStats.pending < 600) {
-        failures.push(`pending gloss policy: pending ${catalogStats.pending} too small`);
-      }
       if (catalogStats.pendingEmptyGloss !== catalogStats.pending) {
         failures.push(
           `pending gloss policy: ${catalogStats.pendingEmptyGloss} empty glosses vs ${catalogStats.pending} pending`,

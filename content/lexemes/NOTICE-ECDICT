@@ -1,0 +1,46 @@
+ECDICT excerpts in this directory
+=================================
+
+Chinese glosses and IPA for NGSL-Spoken remainder lemmas tagged `ecdict-mit`
+are derived from ECDICT, an MIT-licensed English–Chinese dictionary.
+
+Upstream: https://github.com/skywind3000/ECDICT
+License: MIT
+Copyright (c) 2025 Linwei
+
+The MIT license text is included below. Redistribution of these excerpts must
+keep this notice.
+
+This file does **not** cover:
+- NGSL-Spoken 1.2 lemmas / English short definitions (CC BY-SA 4.0,
+  Charles Browne & Brent Culligan) — see content/packs/ngsl-s-1.2/NOTICE
+- Human-edited rows in enrichment-top50-zh.json (no `ecdict-mit` tag)
+
+The full ECDICT CSV is not stored in this repository. Rebuild remainder rows
+with:
+
+  curl -L -o /tmp/ecdict.csv https://raw.githubusercontent.com/skywind3000/ECDICT/master/ecdict.csv
+  npm run enrichment:merge -- --ecdict /tmp/ecdict.csv
+
+---------------------------------------------------------------------------
+MIT License
+
+Copyright (c) 2025 Linwei
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

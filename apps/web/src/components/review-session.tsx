@@ -13,6 +13,7 @@ import {
   apprenticeNoteAfterGrade,
   composeBatchWhyDebug,
   composeLearnerBatchWhy,
+  dayIdShanghai,
   defaultIncludePhonology,
   deriveAspectUnlockState,
   formatDueShanghai,
@@ -159,6 +160,7 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
     note: null as string | null,
     canContinue: false,
   });
+  const [showUseHint, setShowUseHint] = useState(false);
 
   useEffect(() => {
     setShowDebug(isLearnerDebug());
@@ -167,10 +169,10 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
 
   const filteredPrompts = useMemo(() => {
     if (!pool) return [];
-    if (idsFromQuery.length === 0) return pool.prompts;
+    if (idsFromQuery.length === 0) return pool.prompts.slice(0, 5);
     const set = new Set(idsFromQuery);
     const filtered = pool.prompts.filter((prompt) => set.has(prompt.lexeme_id));
-    return filtered.length > 0 ? filtered : pool.prompts;
+    return filtered.length > 0 ? filtered : pool.prompts.slice(0, 5);
   }, [pool, idsFromQuery]);
 
   const promptKey = filteredPrompts.map((prompt) => prompt.card_id).join("|");
@@ -189,6 +191,7 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
     let why = "";
     let batchId = "";
     let questId = questFromQuery;
+    let dayPlanLog: EventLogSnapshot | null = null;
 
     if (fromDay) {
       try {
@@ -196,7 +199,7 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
         if (raw) {
           const plan = JSON.parse(raw) as AcceptedDayPlan;
           if (plan.version === 1) {
-            log.restore(plan.event_log);
+            dayPlanLog = plan.event_log;
             questId = plan.variant.quest_id ?? questId;
             setDayNote(
               `来自日课提案 ${plan.variant.id} · ${plan.intent} · day ${plan.day_id}`,
@@ -210,12 +213,11 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
 
     const opened = openStoredRound(localStorage, storageKey(pool.id, aspect), (round) => {
       // Replay checks the snapshot. openStoredRound writes only after this returns.
+      // Keep historical ReviewLogs across batches; do not reject when today picks new lexemes.
       tide.restore(round.tide);
       if (round.log && typeof round.log === "object") {
         log.restore(round.log as EventLogSnapshot);
       }
-      const complete = filteredPrompts.every((prompt) => tide.getCard(prompt.card_id));
-      if (!complete) throw new Error("snapshot missing cards");
     });
     if (opened.status === "held") {
       setRecordHold(opened.message);
@@ -226,28 +228,48 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
     setRecordHold(null);
 
     const saved: StoredRound | null = opened.status === "ready" ? opened.round : null;
-    const savedOk =
-      !fromDay &&
-      opened.status === "ready" &&
-      saved !== null &&
+    const hasHistory = opened.status === "ready" && saved !== null && saved.tide.cards.length > 0;
+    const sameBatch =
+      hasHistory &&
       saved.aspect === aspect &&
       Array.isArray(saved.lexemeIds) &&
-      saved.lexemeIds.join("|") === ids.join("|") &&
-      saved.tide.cards.length > 0;
+      saved.lexemeIds.join("|") === ids.join("|");
 
-    if (savedOk && saved && opened.status === "ready") {
-      nextIndex = typeof saved.index === "number" ? saved.index : 0;
-      nextPhase = normalizeRoundPhase(saved.phase);
-      nextTyped = typeof saved.typed === "string" ? saved.typed : "";
-      nextReveal = (saved.reveal ?? null) as AspectReveal | null;
-      nextDue = typeof saved.lastDue === "string" || saved.lastDue === null ? saved.lastDue : null;
-      why = typeof saved.why === "string" ? saved.why : "";
-      batchId = typeof saved.batchId === "string" ? saved.batchId : "";
-      questId = typeof saved.questId === "string" ? saved.questId : questId;
+    if (hasHistory && saved && opened.status === "ready") {
+      // Always keep restored FSRS cards + ReviewLogs (including when fromDay=true).
       if (opened.saved === false && opened.message) setError(opened.message);
+      const savedPhase = normalizeRoundPhase(saved.phase);
+      if (sameBatch && savedPhase !== "summary") {
+        nextIndex = typeof saved.index === "number" ? saved.index : 0;
+        nextPhase = savedPhase;
+        nextTyped = typeof saved.typed === "string" ? saved.typed : "";
+        nextReveal = (saved.reveal ?? null) as AspectReveal | null;
+        nextDue = typeof saved.lastDue === "string" || saved.lastDue === null ? saved.lastDue : null;
+        why = typeof saved.why === "string" ? saved.why : "";
+        batchId = typeof saved.batchId === "string" ? saved.batchId : "";
+        questId = typeof saved.questId === "string" ? saved.questId : questId;
+      }
     } else {
       tide.restore({ cards: [], logs: [] });
       log.restore({ runs: [], proposals: [], events: [], eval_scores: [] });
+    }
+
+    if (dayPlanLog) {
+      // Merge day-plan events without wiping historical review_logs or learning_events.
+      const seenEventIds = new Set(log.events.map((e) => e.id));
+      for (const evt of dayPlanLog.events ?? []) {
+        if (!seenEventIds.has(evt.id)) {
+          log.events.push(evt);
+          seenEventIds.add(evt.id);
+        }
+      }
+      const seenProposalIds = new Set(log.proposals.map((p) => p.id));
+      for (const prop of dayPlanLog.proposals ?? []) {
+        if (!seenProposalIds.has(prop.id)) {
+          log.proposals.push(prop);
+          seenProposalIds.add(prop.id);
+        }
+      }
     }
 
     if (!why) {
@@ -614,7 +636,7 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
           <CardDescription>{recordHold}</CardDescription>
         </CardHeader>
         <CardContent>
-          <Button type="button" render={<Link href="/" />}>
+          <Button nativeButton={false} render={<Link href="/" />}>
             回营地
           </Button>
         </CardContent>
@@ -687,7 +709,7 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
                 {item.title}
               </Button>
             ))}
-            <Button type="button" size="sm" variant="outline" render={<Link href="/day" />}>
+            <Button size="sm" variant="outline" nativeButton={false} render={<Link href="/day" />}>
               日课提案
             </Button>
           </div>
@@ -716,18 +738,43 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
       {phase === "use" ? (
         <Card>
           <CardHeader>
+            <Badge variant="secondary" className="w-fit">
+              意→英主动产出
+            </Badge>
             <CardTitle className="font-display text-2xl">用这个词写一句</CardTitle>
-            <CardDescription>写短一点就行。我们只看这句话里有没有这个词。</CardDescription>
+            <CardDescription>
+              先看中文意思，边小声说出口边写一句日常短句，练「想到意思 → 蹦出英文」的通路。
+            </CardDescription>
           </CardHeader>
           <CardContent className="flex flex-col gap-3">
-            <p className="font-display text-3xl">{useView.lemma}</p>
+            <div className="rounded-lg border border-border/80 bg-secondary/40 px-4 py-3">
+              <p className="text-xs text-muted-foreground">中文意思线索</p>
+              <p className="mt-1 text-xl font-medium">
+                {pool.lexemes.find((row) => row.orthography === useView.lemma)?.gloss_zh ??
+                  prompt.gloss_zh ??
+                  useView.lemma}
+              </p>
+              <div className="mt-2 flex flex-wrap items-center gap-2">
+                <Button
+                  type="button"
+                  size="sm"
+                  variant="ghost"
+                  onClick={() => setShowUseHint((prev) => !prev)}
+                >
+                  {showUseHint ? "隐藏英文词" : "想不起来？显示英文词"}
+                </Button>
+                {showUseHint ? (
+                  <span className="font-display text-xl text-primary">{useView.lemma}</span>
+                ) : null}
+              </div>
+            </div>
             <Textarea
               value={useView.text}
               onChange={(event) => {
                 meaningUseRef.current?.setText(event.target.value);
                 refreshUse();
               }}
-              placeholder="写一句短的"
+              placeholder="试着先开口说出来，再写一句简短的日常英文"
             />
             {useView.note ? <p className="text-sm text-muted-foreground">{useView.note}</p> : null}
             <div className="flex flex-wrap gap-2">
@@ -738,7 +785,13 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
                 先跳过
               </Button>
               {useView.canContinue ? (
-                <Button type="button" onClick={finishUse}>
+                <Button
+                  type="button"
+                  onClick={() => {
+                    setShowUseHint(false);
+                    finishUse();
+                  }}
+                >
                   继续
                 </Button>
               ) : null}
@@ -752,6 +805,14 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
           onReset={reset}
           showDebug={showDebug}
           freshGain={freshGain}
+          batchWords={filteredPrompts.map((p) => {
+            const lx = pool.lexemes.find((row) => row.id === p.lexeme_id);
+            return {
+              id: p.lexeme_id,
+              orthography: lx?.orthography ?? p.orthography_hint ?? p.lexeme_id,
+              gloss_zh: lx?.gloss_zh ?? p.gloss_zh ?? "",
+            };
+          })}
         />
       ) : practiceBlocked ? (
         <Card className="tide-stage realm-locked overflow-hidden border-border/60">
@@ -767,7 +828,7 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
           </CardHeader>
           <CardContent className="flex flex-col items-start gap-3">
             {aspect !== "meaning" ? (
-              <Button type="button" size="lg" render={<Link href={meaningPracticeHref} />}>
+              <Button size="lg" nativeButton={false} render={<Link href={meaningPracticeHref} />}>
                 去练意思
               </Button>
             ) : null}
@@ -946,22 +1007,99 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
   );
 }
 
+const DAILY_CUE_STORAGE_KEY = "echo-shards.daily-cues.v1";
+const DAILY_CUE_PRESETS = [
+  "倒水 / 拿水杯时",
+  "等电梯 / 上下楼时",
+  "打开电脑 / 解锁手机时",
+  "买咖啡 / 点餐时",
+  "开会 / 汇报前",
+] as const;
+
+interface DailyCueItem {
+  id: string;
+  day_id: string;
+  lexeme_id: string;
+  orthography: string;
+  gloss_zh: string;
+  cue: string;
+  spoken_count: number;
+}
+
+function loadDailyCues(): DailyCueItem[] {
+  try {
+    const raw = localStorage.getItem(DAILY_CUE_STORAGE_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw) as { version?: number; items?: DailyCueItem[] };
+    if (parsed.version !== 1 || !Array.isArray(parsed.items)) return [];
+    return parsed.items;
+  } catch {
+    return [];
+  }
+}
+
+function saveDailyCues(items: DailyCueItem[]): void {
+  try {
+    localStorage.setItem(DAILY_CUE_STORAGE_KEY, JSON.stringify({ version: 1, items }));
+  } catch {
+    // ignore storage quota errors
+  }
+}
+
 function Summary({
   engine,
   lastDue,
   onReset,
   showDebug,
   freshGain,
+  batchWords,
 }: {
   engine: Engine;
   lastDue: string | null;
   onReset: () => void;
   showDebug: boolean;
   freshGain: string | null;
+  batchWords: Array<{ id: string; orthography: string; gloss_zh: string }>;
 }) {
   const cards = engine.tide.allCards();
   const aspectLabel = ASPECT_LABEL[engine.aspect];
   const forgeOpen = Boolean(freshGain?.includes("开练"));
+  const today = useMemo(() => dayIdShanghai(), []);
+  const [selectedWordId, setSelectedWordId] = useState(batchWords[0]?.id ?? "");
+  const [cueText, setCueText] = useState<string>(DAILY_CUE_PRESETS[0]);
+  const [cues, setCues] = useState<DailyCueItem[]>(() =>
+    typeof localStorage !== "undefined"
+      ? loadDailyCues().filter((item) => item.day_id === today)
+      : [],
+  );
+
+  function addDailyCue() {
+    const target = batchWords.find((w) => w.id === selectedWordId) ?? batchWords[0];
+    const cleanCue = cueText.trim();
+    if (!target || !cleanCue) return;
+    const all = loadDailyCues().filter((item) => item.day_id === today);
+    const nextItem: DailyCueItem = {
+      id: `${today}:${target.id}:${Date.now()}`,
+      day_id: today,
+      lexeme_id: target.id,
+      orthography: target.orthography,
+      gloss_zh: target.gloss_zh,
+      cue: cleanCue,
+      spoken_count: 0,
+    };
+    const updated = [...all, nextItem];
+    saveDailyCues(updated);
+    setCues(updated);
+  }
+
+  function markCueSpoken(id: string) {
+    const updated = cues.map((item) =>
+      item.id === id ? { ...item, spoken_count: item.spoken_count + 1 } : item,
+    );
+    saveDailyCues(updated);
+    setCues(updated);
+  }
+
   return (
     <div className="flex flex-col gap-4">
       <Card className={forgeOpen ? "realm-forge-open" : undefined}>
@@ -972,7 +1110,7 @@ function Summary({
           <CardTitle className="font-display text-3xl">这一潮过去了</CardTitle>
           <CardDescription>
             {freshGain ? `${freshGain}。` : lastDue ? `最后一张 · 改天再练 ${lastDue}。` : ""}
-            {aspectLabel}这一潮走完了；可以去市集把词用出来。
+            {aspectLabel}这一潮走完了；可以去市集把词用出来，或把词绑到日常事物上触发开口。
           </CardDescription>
         </CardHeader>
         <CardContent className="flex flex-wrap gap-2">
@@ -980,8 +1118,8 @@ function Summary({
             再练一轮
           </Button>
           <Button
-            type="button"
             variant="outline"
+            nativeButton={false}
             render={
               <Link
                 href={
@@ -994,11 +1132,87 @@ function Summary({
           >
             去市集把词用出来
           </Button>
-          <Button type="button" variant="ghost" render={<Link href="/day" />}>
+          <Button variant="ghost" nativeButton={false} render={<Link href="/day" />}>
             回日课
           </Button>
         </CardContent>
       </Card>
+
+      {batchWords.length > 0 ? (
+        <Card>
+          <CardHeader>
+            <Badge variant="secondary" className="w-fit">
+              日常触发 · If-Then
+            </Badge>
+            <CardTitle className="font-display text-xl">绑定日常事物，看到就开口</CardTitle>
+            <CardDescription>
+              挑 1 个今天的词，绑到今天必然会碰到的事物或动作上。生活里触发开口不改下次复习时间。
+            </CardDescription>
+          </CardHeader>
+          <CardContent className="flex flex-col gap-3">
+            <div className="flex flex-wrap gap-2">
+              {batchWords.map((w) => (
+                <Button
+                  key={w.id}
+                  type="button"
+                  size="sm"
+                  variant={w.id === selectedWordId ? "default" : "outline"}
+                  onClick={() => setSelectedWordId(w.id)}
+                >
+                  {w.orthography}
+                  {w.gloss_zh ? `（${w.gloss_zh.split("；")[0]}）` : ""}
+                </Button>
+              ))}
+            </div>
+            <div className="flex flex-wrap gap-1.5">
+              {DAILY_CUE_PRESETS.map((preset) => (
+                <Button
+                  key={preset}
+                  type="button"
+                  size="sm"
+                  variant={cueText === preset ? "secondary" : "ghost"}
+                  onClick={() => setCueText(preset)}
+                >
+                  {preset}
+                </Button>
+              ))}
+            </div>
+            <div className="flex flex-col gap-2 sm:flex-row">
+              <Input
+                value={cueText}
+                onChange={(event) => setCueText(event.target.value)}
+                placeholder="例如：看到桌上的水杯 / 等电梯时"
+              />
+              <Button type="button" onClick={addDailyCue}>
+                绑定触发
+              </Button>
+            </div>
+            {cues.length > 0 ? (
+              <ul className="flex flex-col gap-2 border-t border-border/70 pt-3">
+                {cues.map((item) => (
+                  <li
+                    key={item.id}
+                    className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-border/70 bg-secondary/30 px-3 py-2 text-sm"
+                  >
+                    <span>
+                      <strong>当 {item.cue}</strong> → 开口用 <strong>{item.orthography}</strong>
+                      {item.gloss_zh ? `（${item.gloss_zh.split("；")[0]}）` : ""} 说一句
+                    </span>
+                    <Button
+                      type="button"
+                      size="sm"
+                      variant="outline"
+                      onClick={() => markCueSpoken(item.id)}
+                    >
+                      刚在生活里说了一句{item.spoken_count > 0 ? ` (${item.spoken_count})` : ""}
+                    </Button>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+          </CardContent>
+        </Card>
+      ) : null}
       {showDebug
         ? TOPRA_ASPECTS.map((track) => (
             <Card key={track} size="sm">

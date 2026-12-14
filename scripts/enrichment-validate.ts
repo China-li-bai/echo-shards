@@ -115,8 +115,11 @@ function validateCatalog(path: string): string[] {
       }
     }
   }
-  if (pending < 600) {
-    failures.push(`pending count ${pending} too low — did someone invent glosses?`);
+  if (rows.length !== 721) {
+    failures.push(`catalog length ${rows.length} !== 721`);
+  }
+  if (ready + pending !== rows.length) {
+    failures.push(`catalog has partial/unknown rows: ready=${ready}, pending=${pending}, total=${rows.length}`);
   }
   if (ready < 1) failures.push("no ready rows in catalog");
   return failures;

@@ -117,15 +117,13 @@ export function getDayLexemeOptions(): DayLexemeOption[] {
     phonetic_text: row.phonetic_text,
     source: "seed" as const,
   }));
-  const ngsl = readyLexemes(catalog())
-    .slice(0, 8)
-    .map((row) => ({
-      id: row.id,
-      orthography: row.orthography,
-      gloss_zh: row.gloss_zh,
-      phonetic_text: row.phonetic_text,
-      source: "ngsl" as const,
-    }));
+  const ngsl = readyLexemes(catalog()).map((row) => ({
+    id: row.id,
+    orthography: row.orthography,
+    gloss_zh: row.gloss_zh,
+    phonetic_text: row.phonetic_text,
+    source: "ngsl" as const,
+  }));
   const seen = new Set<string>();
   const out: DayLexemeOption[] = [];
   for (const row of [...seed, ...ngsl]) {
@@ -138,7 +136,7 @@ export function getDayLexemeOptions(): DayLexemeOption[] {
 
 export function getReviewPools(aspect: Aspect = "form"): ReviewPool[] {
   const seed = bundledSeedLexemes();
-  const ngsl = readyLexemes(catalog()).slice(0, 5);
+  const ngsl = readyLexemes(catalog());
   const aspectLabel =
     aspect === "meaning" ? "意思" : aspect === "phonology_text" ? "读音" : "拼写";
   return [
@@ -153,7 +151,7 @@ export function getReviewPools(aspect: Aspect = "form"): ReviewPool[] {
     {
       id: "ngsl",
       title: "常用词 · 可以练",
-      detail: `挑了几个有中文义的常用词。这一轮只练${aspectLabel}。`,
+      detail: `可以练的 ${ngsl.length} 个常用高频词，每轮取 5 个词只练${aspectLabel}。`,
       aspect,
       prompts: buildPublicPrompts(ngsl, aspect),
       lexemes: ngsl,

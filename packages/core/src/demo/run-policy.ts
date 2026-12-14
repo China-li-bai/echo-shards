@@ -53,7 +53,9 @@ if (pending !== meta.stats.enrichment_pending) {
 if (touched !== meta.stats.enrichment_touched) {
   failures.push(`touched ${touched} !== meta ${meta.stats.enrichment_touched}`);
 }
-if (pending < 600) failures.push(`pending ${pending} is too small to be the real floor`);
+if (touched + pending !== catalog.length) {
+  failures.push(`touched (${touched}) + pending (${pending}) !== catalog (${catalog.length})`);
+}
 
 const prompts = buildPublicPrompts(seed, "form");
 const expectedIds = seed.map((lexeme) => cardIdFor(LOCAL_LEARNER_ID, lexeme.id, "form"));

@@ -12,6 +12,9 @@
 
 | 文档 | 地位 |
 | --- | --- |
+| [architecture/README.md](architecture/README.md) | **精简架构总览与指标驱动演进计划（Stage 0→3，防过度设计）** |
+| [architecture/learning-flow-and-ux.md](architecture/learning-flow-and-ux.md) | **零基础学习心流、2h 冷却与全站页面/M3 交互规范** |
+| [architecture/adrs.md](architecture/adrs.md) | **核心架构决策记录（ADR-001～004）与分阶段 PRR 门禁** |
 | [product-design-audit-2026-11-11.md](product-design-audit-2026-11-11.md) | `7389a8a` 的学徒面审核、对自定每日量和多种练法的结论、分阶段设计 |
 | [architecture-data-review-2026-11-15.md](architecture-data-review-2026-11-15.md) | 当前代码的四层架构和数据放在哪。调度契约仍以上级文档为准 |
 | [evolution-architecture.md](evolution-architecture.md) | 技术路线、数据与 AI 设计、评测、口语后续。现状节是 `bcc2b4a` 快照 |

@@ -101,7 +101,7 @@ export function LookAheadGate({ cards }: { cards: LookCard[] }) {
           </CardDescription>
         </CardHeader>
         <CardContent>
-          <Button type="button" size="lg" render={<Link href="/day" />}>
+          <Button size="lg" nativeButton={false} render={<Link href="/day" />}>
             去日课
           </Button>
         </CardContent>

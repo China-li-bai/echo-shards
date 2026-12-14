@@ -130,24 +130,27 @@ export function FormShardWall({ labels, questTargetsById }: FormShardWallProps) 
 
   return (
     <>
-      <Card className="realm-form wall-card overflow-hidden border-primary/20 bg-card/90">
-        <CardHeader className="gap-2 sm:flex-row sm:items-start sm:justify-between">
+      <Card className="realm-form wall-card overflow-hidden border-border/55 bg-card">
+        <CardHeader className="gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div className="space-y-1">
             <div className="flex flex-wrap items-center gap-2">
               <Badge className="realm-badge">拼写</Badge>
-              <CardTitle className="font-display text-2xl">拼写残片墙</CardTitle>
+              <CardTitle className="font-display text-xl sm:text-2xl">拼写残片墙</CardTitle>
             </div>
             <CardDescription className="max-w-xl text-sm leading-relaxed">
               练过之后，痕迹会留在这里
             </CardDescription>
           </div>
-          <p className="text-xs text-muted-foreground sm:text-right" aria-live="polite">
+          <p
+            className="inline-flex w-fit shrink-0 items-center rounded-full bg-muted/75 px-3 py-1 text-xs font-medium text-muted-foreground"
+            aria-live="polite"
+          >
             {ready ? wallMeta(view) : "读取练习痕迹…"}
           </p>
         </CardHeader>
         <CardContent className="space-y-3">
           <div
-            className={`wall-stage relative overflow-hidden rounded-xl ${
+            className={`wall-stage relative overflow-hidden rounded-[20px] ${
               view.cold || !ready ? "wall-stage-cold" : ""
             }`}
           >
@@ -172,7 +175,7 @@ export function FormShardWall({ labels, questTargetsById }: FormShardWallProps) 
 
             <div className="wall-tide-line" aria-hidden="true" />
 
-            <div className="shard-grid relative z-[1] flex min-h-[160px] flex-col items-center justify-center gap-3 px-3.5 py-6 pb-10">
+            <div className="shard-grid relative z-[1] flex min-h-[168px] flex-col items-center justify-center gap-3 px-4 py-7 pb-11">
               {!ready ? (
                 <p className="text-sm text-muted-foreground">读取练过之后，痕迹会留在这里…</p>
               ) : view.cold ? (
@@ -184,10 +187,10 @@ export function FormShardWall({ labels, questTargetsById }: FormShardWallProps) 
                     练过意思并隔夜后，痕迹会出现在这里
                   </p>
                   <Button
-                    type="button"
                     variant="outline"
                     size="lg"
                     className="mt-4"
+                    nativeButton={false}
                     render={<Link href={practiceHref} />}
                   >
                     先去练意思
@@ -254,18 +257,19 @@ export function FormShardWall({ labels, questTargetsById }: FormShardWallProps) 
           }}
         >
           <div className="shard-sheet">
+            <div className="mx-auto mb-3 h-1 w-9 rounded-full bg-border" aria-hidden="true" />
             <div className="flex items-start justify-between gap-3">
               <div>
-                <p id="shard-sheet-lemma" className="font-display text-3xl tracking-tight">
+                <p id="shard-sheet-lemma" className="font-specimen text-3xl tracking-tight">
                   {resolveLexemeLabel(selected.lexeme_id, labels)}
                 </p>
-                <span className="mt-1 inline-block rounded-full bg-primary/10 px-2 py-0.5 text-xs font-semibold text-primary">
+                <span className="mt-1.5 inline-block rounded-full bg-secondary px-2.5 py-0.5 text-xs font-medium text-secondary-foreground">
                   形 · 拼写痕迹
                 </span>
               </div>
               <button
                 type="button"
-                className="grid h-8 w-8 place-items-center rounded-lg bg-secondary text-lg text-muted-foreground hover:bg-muted"
+                className="grid size-9 place-items-center rounded-full bg-muted text-lg text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
                 aria-label="关闭"
                 onClick={closeSheet}
               >
@@ -274,10 +278,10 @@ export function FormShardWall({ labels, questTargetsById }: FormShardWallProps) 
             </div>
 
             <div className="mt-4 grid gap-2.5">
-              <div className="rounded-[10px] border border-border bg-secondary/40 px-3.5 py-3">
+              <div className="rounded-2xl bg-[var(--md-sys-color-surface-container-low)] px-4 py-3">
                 <h4 className="mb-1 flex items-center gap-1.5 text-xs font-semibold text-foreground">
                   记得
-                  <span className="rounded border border-border bg-card px-1.5 py-px text-[10px] font-medium text-muted-foreground">
+                  <span className="rounded-full bg-card px-2 py-0.5 text-[10px] font-medium text-muted-foreground">
                     潮汐 · 练习痕迹
                   </span>
                 </h4>
@@ -286,10 +290,10 @@ export function FormShardWall({ labels, questTargetsById }: FormShardWallProps) 
                   {WORD_TIDE_COPY.shardLit} · 不同日子各记得一次，才亮灯；同一天连对不亮。
                 </p>
               </div>
-              <div className="rounded-[10px] border border-border bg-secondary/40 px-3.5 py-3">
+              <div className="rounded-2xl bg-[var(--md-sys-color-surface-container-low)] px-4 py-3">
                 <h4 className="mb-1 flex items-center gap-1.5 text-xs font-semibold text-foreground">
                   用出来过
-                  <span className="rounded border border-border bg-card px-1.5 py-px text-[10px] font-medium text-muted-foreground">
+                  <span className="rounded-full bg-card px-2 py-0.5 text-[10px] font-medium text-muted-foreground">
                     市集 · 成交印记
                   </span>
                 </h4>
@@ -304,21 +308,21 @@ export function FormShardWall({ labels, questTargetsById }: FormShardWallProps) 
               </div>
             </div>
 
-            <div className="mt-3.5 rounded-lg border border-[oklch(0.88_0.04_60)] bg-[oklch(0.96_0.02_60)] px-3 py-2.5 text-xs text-[oklch(0.45_0.08_40)]">
+            <div className="mt-3.5 rounded-2xl bg-secondary/55 px-3.5 py-2.5 text-xs text-secondary-foreground">
               {WORD_TIDE_COPY.shardLit}；潮汐还会再来。
             </div>
 
-            <div className="mt-4 flex flex-wrap items-center gap-3">
+            <div className="mt-5 flex flex-wrap items-center gap-3">
               <button
                 type="button"
-                className="inline-flex h-10 items-center justify-center rounded-md bg-primary px-4 text-sm font-semibold text-primary-foreground hover:opacity-90"
+                className="inline-flex h-10 items-center justify-center rounded-full bg-primary px-6 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
                 onClick={closeSheet}
               >
                 就这样
               </button>
               <Link
                 href="/review?aspect=meaning"
-                className="text-sm text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
+                className="rounded-full px-3 py-2 text-sm font-medium text-primary transition-colors hover:bg-primary/8"
               >
                 去潮汐再碰一下
               </Link>

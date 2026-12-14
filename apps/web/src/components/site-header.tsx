@@ -47,10 +47,10 @@ export function SiteHeader() {
   const showDeferred = unlocked === true;
 
   return (
-    <header className="sticky top-0 z-20 border-b border-border/80 bg-background/85 backdrop-blur">
-      <div className="mx-auto flex w-full max-w-5xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
-        <Link href="/" className="flex items-center gap-2">
-          <span className="grid size-8 place-items-center rounded-md bg-primary text-primary-foreground">
+    <header className="sticky top-0 z-20 border-b border-border/50 bg-background/85 backdrop-blur-md">
+      <div className="mx-auto flex h-16 w-full max-w-5xl items-center justify-between gap-4 px-4 sm:px-6">
+        <Link href="/" className="group flex items-center gap-2.5">
+          <span className="grid size-9 place-items-center rounded-2xl bg-primary text-primary-foreground shadow-[0_1px_3px_rgba(0,106,106,0.22)] transition-transform duration-200 group-hover:scale-[1.03]">
             <svg viewBox="0 0 32 32" className="size-5" aria-hidden>
               <path
                 d="M4 22c4.5-8 8-8 11-1.5C18 27 21.5 27 28 16"
@@ -63,12 +63,19 @@ export function SiteHeader() {
             </svg>
           </span>
           <span className="leading-tight">
-            <span className="font-display block text-base font-medium">言灵残片</span>
-            <span className="block text-xs tracking-wide text-muted-foreground">Echo Shards</span>
+            <span className="font-display block text-[15px] font-semibold text-foreground">
+              言灵残片
+            </span>
+            <span className="block text-[11px] font-medium tracking-wide text-muted-foreground">
+              Echo Shards
+            </span>
           </span>
         </Link>
-        <div className="flex items-center gap-2 sm:gap-3">
-          <nav className="flex flex-wrap items-center gap-1 text-sm" aria-label="主壳">
+        <div className="flex items-center gap-1.5 sm:gap-2">
+          <nav
+            className="flex flex-wrap items-center gap-1 text-sm"
+            aria-label="主壳"
+          >
             {ALWAYS.map((link) => {
               const active = isActive(pathname, link.href);
               return (
@@ -76,9 +83,9 @@ export function SiteHeader() {
                   key={link.href}
                   href={link.href}
                   className={cn(
-                    "rounded-md px-2.5 py-1.5 text-muted-foreground hover:bg-muted hover:text-foreground",
+                    "rounded-full px-3.5 py-1.5 font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground",
                     active &&
-                      "bg-primary text-primary-foreground hover:bg-primary hover:text-primary-foreground",
+                      "bg-secondary text-secondary-foreground hover:bg-secondary",
                   )}
                   aria-current={active ? "page" : undefined}
                 >
@@ -92,7 +99,7 @@ export function SiteHeader() {
                 return (
                   <span
                     key={link.href}
-                    className="cursor-not-allowed rounded-md px-2.5 py-1.5 text-muted-foreground/45"
+                    className="cursor-not-allowed rounded-full px-3 py-1.5 text-muted-foreground/45"
                     aria-disabled="true"
                     title="练完一轮再来"
                   >
@@ -105,9 +112,9 @@ export function SiteHeader() {
                   key={link.href}
                   href={link.href}
                   className={cn(
-                    "rounded-md px-2.5 py-1.5 text-muted-foreground hover:bg-muted hover:text-foreground",
+                    "rounded-full px-3.5 py-1.5 font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground",
                     active &&
-                      "bg-primary text-primary-foreground hover:bg-primary hover:text-primary-foreground",
+                      "bg-secondary text-secondary-foreground hover:bg-secondary",
                   )}
                   aria-current={active ? "page" : undefined}
                 >
@@ -116,7 +123,7 @@ export function SiteHeader() {
               );
             })}
             {navReady && !showDeferred ? (
-              <span className="ml-0.5 hidden text-[11px] text-muted-foreground/70 sm:inline">
+              <span className="ml-1 hidden rounded-full bg-muted/80 px-2.5 py-1 text-[11px] text-muted-foreground sm:inline">
                 练完一轮再来
               </span>
             ) : null}
@@ -124,13 +131,13 @@ export function SiteHeader() {
           <details className="relative">
             <summary
               className={cn(
-                "cursor-pointer list-none rounded-md px-2.5 py-1.5 text-sm text-muted-foreground hover:bg-muted hover:text-foreground [&::-webkit-details-marker]:hidden",
+                "cursor-pointer list-none rounded-full px-3.5 py-1.5 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground [&::-webkit-details-marker]:hidden",
                 workshopActive && "bg-secondary text-secondary-foreground",
               )}
             >
               工坊
             </summary>
-            <div className="absolute right-0 mt-1 min-w-[8.5rem] rounded-lg border border-border bg-card p-1 shadow-md">
+            <div className="absolute right-0 mt-2 min-w-[9.5rem] rounded-2xl border border-border/60 bg-card p-1.5 shadow-[0_8px_24px_rgba(0,32,32,0.12)]">
               {WORKSHOP.map((link) => {
                 const active = isActive(pathname, link.href);
                 return (
@@ -138,8 +145,8 @@ export function SiteHeader() {
                     key={link.href}
                     href={link.href}
                     className={cn(
-                      "block rounded-md px-2.5 py-1.5 text-sm text-muted-foreground hover:bg-muted hover:text-foreground",
-                      active && "bg-primary text-primary-foreground hover:bg-primary",
+                      "block rounded-xl px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground",
+                      active && "bg-secondary text-secondary-foreground hover:bg-secondary",
                     )}
                     aria-current={active ? "page" : undefined}
                   >

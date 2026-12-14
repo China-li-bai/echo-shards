@@ -34,6 +34,14 @@ export const PackMetaSchema = z.object({
 });
 export type PackMetaFile = z.infer<typeof PackMetaSchema>;
 
+function lexemeFields(row: CatalogLexeme): unknown {
+  return {
+    ...row,
+    cefr: row.cefr ?? undefined,
+    example_sentence_zh: row.example_sentence_zh?.trim() || undefined,
+  };
+}
+
 /** Ready rows only. Empty glosses are not coerced into Lexeme. */
 export function readyLexemes(rows: CatalogLexeme[]): Lexeme[] {
   const ready = rows.filter(
@@ -43,7 +51,7 @@ export function readyLexemes(rows: CatalogLexeme[]): Lexeme[] {
       row.phonetic_text.trim() &&
       row.example_sentence.trim(),
   );
-  return LexemeSchema.array().parse(ready);
+  return LexemeSchema.array().parse(ready.map(lexemeFields));
 }
 
 export function parseSeedLexemes(raw: unknown): Lexeme[] {

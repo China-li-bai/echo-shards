@@ -18,9 +18,14 @@ export default function EnrichmentPage() {
         <p className="text-sm font-medium tracking-[0.16em] text-primary uppercase">
           审校
         </p>
-        <h1 className="font-display mt-2 text-4xl sm:text-5xl">待补中文义</h1>
+        <h1 className="font-display mt-2 text-4xl sm:text-5xl">
+          {floor.counts.pending > 0 ? "待补中文义" : "中文义已齐"}
+        </h1>
         <p className="mt-3 text-muted-foreground">
-          下面这些词还缺中文义，留给人手。词条在{" "}
+          {floor.counts.pending > 0
+            ? "下面这些词还缺中文义，留给人手。"
+            : "常用词都有中文义了。"}
+          词条在{" "}
           <Link className="underline" href="/lexemes">
             词库
           </Link>
@@ -68,18 +73,19 @@ export default function EnrichmentPage() {
           搭建者：如何合并一批审校稿
         </summary>
         <div className="space-y-2 border-t border-border px-4 py-3 font-mono text-sm text-muted-foreground">
-          <p>缺字段的行会被 merge 拒绝。详见 docs/enrichment-pipeline.md。</p>
+          <p>缺字段的行会被 merge 拒绝。词典导入用 ECDICT（MIT），不会覆盖已有人工行。详见 docs/enrichment-pipeline.md。</p>
           <p>1. npm run enrichment:queue</p>
-          <p>2. 编辑 content/lexemes/enrichment-queue.json（填 gloss_zh / phonetic_text / example；status=reviewed）</p>
+          <p>2. 编辑 content/lexemes/enrichment-queue.json（填中文义 / 音标 / 例句；status=reviewed）</p>
           <p>3. npm run enrichment:merge -- --from content/lexemes/enrichment-queue.json</p>
-          <p>4. npm run enrichment:validate && npm run check</p>
+          <p>4. 或：npm run enrichment:merge -- --ecdict /tmp/ecdict.csv</p>
+          <p>5. npm run enrichment:validate && npm run check</p>
         </div>
       </details>
 
       <Card>
         <CardHeader>
           <div className="flex flex-wrap gap-2">
-            <Badge variant="secondary">待审</Badge>
+            <Badge variant="secondary">{floor.counts.pending > 0 ? "待补" : "已齐"}</Badge>
             {queue?.generated_at ? (
               <Badge variant="outline">{queue.generated_at}</Badge>
             ) : (
@@ -91,7 +97,9 @@ export default function EnrichmentPage() {
         </CardHeader>
         <CardContent>
           {!queue?.items?.length ? (
-            <p className="text-muted-foreground">队列还是空的。</p>
+            <p className="text-muted-foreground">
+              {floor.counts.pending > 0 ? "队列还是空的。" : "没有要补的词了。"}
+            </p>
           ) : (
             <ul className="flex flex-col gap-2">
               {queue.items.map((item) => (

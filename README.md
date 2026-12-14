@@ -31,7 +31,7 @@ npm run dev       # http://127.0.0.1:43123
 | --- | --- |
 | `npm run demo` | 5 个种子词的形界潮汐，打印 Asia/Shanghai due。结束时应看到 `Demo OK.` |
 | `npm run demo:quest` | 校验 `content/quests/echo-bazaar-info-gap-01.yaml` |
-| `npm run demo:policy` | 拒绝写 due、TOPRA 单 aspect、721/671 词量、must_elicit |
+| `npm run demo:policy` | 拒绝写 due、TOPRA 单 aspect、721 词量与 pending 空 gloss、must_elicit |
 | `npm run demo:day` | Curriculum Director 日课提案：dayId、2–3 variants、load ≤5 |
 | `npm run demo:eval` | Eval Sentinel 金标 + draftQuest 写入 `content/quests/generated/` |
 | `npm run typecheck` | `packages/core` 与 `apps/web` |
@@ -39,7 +39,7 @@ npm run dev       # http://127.0.0.1:43123
 | `npm run import:ngsl-s` | 从官方词表重写 `content/lexemes/ngsl-s-*.json`（不发明 gloss） |
 | `npm run enrichment:validate` | 校验 enrichment / catalog：pending 必须空 gloss_zh |
 | `npm run enrichment:queue` | 写出下一批评审队列（仅上游英义） |
-| `npm run enrichment:merge` | 合并已审校 JSON → enrichment + re-import |
+| `npm run enrichment:merge` | 合并已审校 JSON，或 `--ecdict` 导入剩余词 |
 | `npm run check` | test + assert + typecheck + build + enrichment:validate |
 
 开发服务器绑定 `0.0.0.0:43123`。页面：

@@ -36,9 +36,12 @@ export interface AcceptedDayPlan {
 export function DayDesk({ options }: { options: DayLexemeOption[] }) {
   const router = useRouter();
   const [intent, setIntent] = useState(DEFAULT_INTENT);
-  const [selected, setSelected] = useState<string[]>(() =>
-    options.filter((row) => row.source === "seed").slice(0, 5).map((row) => row.id),
-  );
+  const ngslOptions = useMemo(() => options.filter((row) => row.source === "ngsl"), [options]);
+  const [ngslOffset, setNgslOffset] = useState(0);
+  const [selected, setSelected] = useState<string[]>(() => {
+    const initial = options.filter((row) => row.source === "seed").slice(0, 5);
+    return initial.map((row) => row.id);
+  });
   const [proposal, setProposal] = useState<ProposalRecord | null>(null);
   const [log] = useState(() => new AgentEventLog());
   const [error, setError] = useState<string | null>(null);
@@ -46,6 +49,17 @@ export function DayDesk({ options }: { options: DayLexemeOption[] }) {
   const [showDebug, setShowDebug] = useState(false);
   const [adopted, setAdopted] = useState<AcceptedDayPlan | null>(null);
   const dayId = useMemo(() => dayIdShanghai(), []);
+
+  function pickNextNgslBatch() {
+    if (ngslOptions.length === 0) return;
+    const nextStart = ngslOffset % ngslOptions.length;
+    const batch: string[] = [];
+    for (let i = 0; i < Math.min(5, ngslOptions.length); i += 1) {
+      batch.push(ngslOptions[(nextStart + i) % ngslOptions.length]!.id);
+    }
+    setSelected(batch);
+    setNgslOffset((nextStart + 5) % ngslOptions.length);
+  }
 
   useEffect(() => {
     setShowDebug(isLearnerDebug());
@@ -251,8 +265,22 @@ export function DayDesk({ options }: { options: DayLexemeOption[] }) {
                 placeholder="例如：今天先练意思"
               />
               <div>
-                <p className="mb-2 text-sm font-medium">词表（最多 5）</p>
-                <div className="flex flex-wrap gap-2">
+                <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+                  <p className="text-sm font-medium">
+                    词表（最多 5 · 当前可用 {options.length} 词）
+                  </p>
+                  {ngslOptions.length > 0 ? (
+                    <Button
+                      type="button"
+                      size="sm"
+                      variant="outline"
+                      onClick={pickNextNgslBatch}
+                    >
+                      换下一批 5 个高频词
+                    </Button>
+                  ) : null}
+                </div>
+                <div className="flex max-h-48 flex-wrap gap-2 overflow-y-auto pr-1">
                   {options.map((row) => {
                     const on = selected.includes(row.id);
                     return (

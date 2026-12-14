@@ -7,9 +7,10 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: "Source Sans 3", "Noto Sans", "Liberation Sans", "WenQuanYi Micro Hei", "Droid Sans Fallback", ui-sans-serif, sans-serif;
+  --font-sans: "Source Sans 3", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono", "Liberation Mono", ui-monospace, monospace;
-  --font-heading: "Fraunces", "Liberation Serif", "Noto Serif", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif;
+  --font-heading: "Source Sans 3", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", ui-sans-serif, system-ui, sans-serif;
+  --font-specimen: "Fraunces", "Liberation Serif", "Noto Serif", serif;
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -39,13 +40,18 @@
   --color-popover: var(--popover);
   --color-card-foreground: var(--card-foreground);
   --color-card: var(--card);
-  --radius-sm: calc(var(--radius) * 0.6);
-  --radius-md: calc(var(--radius) * 0.8);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) * 1.4);
-  --radius-2xl: calc(var(--radius) * 1.8);
-  --radius-3xl: calc(var(--radius) * 2.2);
-  --radius-4xl: calc(var(--radius) * 2.6);
+  --color-surface-low: var(--md-sys-color-surface-container-low);
+  --color-surface-container: var(--md-sys-color-surface-container);
+  --color-surface-high: var(--md-sys-color-surface-container-high);
+  --color-primary-container: var(--md-sys-color-primary-container);
+  --color-on-primary-container: var(--md-sys-color-on-primary-container);
+  --radius-sm: var(--md-sys-shape-corner-small);
+  --radius-md: var(--md-sys-shape-corner-medium);
+  --radius-lg: var(--md-sys-shape-corner-large);
+  --radius-xl: 1.25rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: var(--md-sys-shape-corner-extra-large);
+  --radius-4xl: 2rem;
   --color-realm-form: var(--realm-form);
   --color-realm-form-foreground: var(--realm-form-foreground);
   --color-realm-meaning: var(--realm-meaning);
@@ -55,80 +61,144 @@
 }
 
 :root {
-  --background: oklch(0.962 0.018 88);
-  --foreground: oklch(0.27 0.02 65);
-  --card: oklch(0.985 0.012 92);
-  --card-foreground: oklch(0.27 0.02 65);
-  --popover: oklch(0.985 0.012 92);
-  --popover-foreground: oklch(0.27 0.02 65);
-  --primary: oklch(0.45 0.07 190);
-  --primary-foreground: oklch(0.98 0.01 95);
-  --secondary: oklch(0.92 0.03 85);
-  --secondary-foreground: oklch(0.32 0.03 70);
-  --muted: oklch(0.93 0.02 88);
-  --muted-foreground: oklch(0.48 0.02 70);
-  --accent: oklch(0.9 0.045 55);
-  --accent-foreground: oklch(0.38 0.08 40);
-  --destructive: oklch(0.55 0.16 35);
-  --border: oklch(0.86 0.02 80);
-  --input: oklch(0.86 0.02 80);
-  --ring: oklch(0.5 0.07 190);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
+  /* Google Material Design 3 (Material You) Tonal System — Seed: Calm Teal (#006A6A) */
+  --md-sys-color-primary: #006a6a;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #cce8e7;
+  --md-sys-color-on-primary-container: #002020;
 
-  /* 三界分铸：形冷青 · 义暖赭 · 音墨靛（只作点缀，不整页换肤） */
-  --realm-form: oklch(0.45 0.07 190);
-  --realm-form-foreground: oklch(0.98 0.01 95);
-  --realm-meaning: oklch(0.52 0.09 55);
-  --realm-meaning-foreground: oklch(0.98 0.01 90);
-  --realm-sound: oklch(0.38 0.06 270);
-  --realm-sound-foreground: oklch(0.97 0.01 95);
+  --md-sys-color-secondary: #4a6363;
+  --md-sys-color-on-secondary: #ffffff;
+  --md-sys-color-secondary-container: #d8eceb;
+  --md-sys-color-on-secondary-container: #051f1f;
+
+  --md-sys-color-tertiary: #4b607c;
+  --md-sys-color-on-tertiary: #ffffff;
+  --md-sys-color-tertiary-container: #d3e4ff;
+  --md-sys-color-on-tertiary-container: #041c35;
+
+  --md-sys-color-error: #ba1a1a;
+  --md-sys-color-on-error: #ffffff;
+  --md-sys-color-error-container: #ffdad6;
+
+  --md-sys-color-surface: #f5faf9;
+  --md-sys-color-surface-container-lowest: #ffffff;
+  --md-sys-color-surface-container-low: #eff5f4;
+  --md-sys-color-surface-container: #e9efee;
+  --md-sys-color-surface-container-high: #e3eae8;
+  --md-sys-color-surface-container-highest: #dde4e3;
+
+  --md-sys-color-on-surface: #171d1d;
+  --md-sys-color-on-surface-variant: #3f4948;
+  --md-sys-color-outline: #6f7979;
+  --md-sys-color-outline-variant: #bec9c8;
+
+  /* M3 Shape & Motion Tokens */
+  --md-sys-shape-corner-small: 0.5rem;
+  --md-sys-shape-corner-medium: 0.75rem;
+  --md-sys-shape-corner-large: 1rem;
+  --md-sys-shape-corner-extra-large: 1.75rem;
+  --md-sys-motion-easing-emphasized: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Semantic Mapping for Tailwind / shadcn Components */
+  --background: var(--md-sys-color-surface);
+  --foreground: var(--md-sys-color-on-surface);
+  --card: var(--md-sys-color-surface-container-lowest);
+  --card-foreground: var(--md-sys-color-on-surface);
+  --popover: var(--md-sys-color-surface-container-lowest);
+  --popover-foreground: var(--md-sys-color-on-surface);
+  --primary: var(--md-sys-color-primary);
+  --primary-foreground: var(--md-sys-color-on-primary);
+  --secondary: var(--md-sys-color-secondary-container);
+  --secondary-foreground: var(--md-sys-color-on-secondary-container);
+  --muted: var(--md-sys-color-surface-container);
+  --muted-foreground: var(--md-sys-color-on-surface-variant);
+  --accent: var(--md-sys-color-primary-container);
+  --accent-foreground: var(--md-sys-color-on-primary-container);
+  --destructive: var(--md-sys-color-error);
+  --border: var(--md-sys-color-outline-variant);
+  --input: var(--md-sys-color-outline);
+  --ring: var(--md-sys-color-primary);
+  --chart-1: #006a6a;
+  --chart-2: #4b607c;
+  --chart-3: #825500;
+  --chart-4: #4a6363;
+  --chart-5: #6f7979;
+  --radius: 0.75rem;
+  --sidebar: var(--md-sys-color-surface-container-low);
+  --sidebar-foreground: var(--md-sys-color-on-surface);
+  --sidebar-primary: var(--md-sys-color-primary);
+  --sidebar-primary-foreground: var(--md-sys-color-on-primary);
+  --sidebar-accent: var(--md-sys-color-secondary-container);
+  --sidebar-accent-foreground: var(--md-sys-color-on-secondary-container);
+  --sidebar-border: var(--md-sys-color-outline-variant);
+  --sidebar-ring: var(--md-sys-color-primary);
+
+  /* 三界分铸（M3 Tonal Accents）：形冷青 · 义暖琥珀 · 音墨靛 */
+  --realm-form: #006a6a;
+  --realm-form-foreground: #ffffff;
+  --realm-meaning: #855300;
+  --realm-meaning-foreground: #ffffff;
+  --realm-sound: #4b607c;
+  --realm-sound-foreground: #ffffff;
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+  --md-sys-color-primary: #80d5d4;
+  --md-sys-color-on-primary: #003737;
+  --md-sys-color-primary-container: #004f4f;
+  --md-sys-color-on-primary-container: #9cf1f0;
+
+  --md-sys-color-secondary: #b0cccb;
+  --md-sys-color-on-secondary: #1b3534;
+  --md-sys-color-secondary-container: #324b4b;
+  --md-sys-color-on-secondary-container: #cce8e7;
+
+  --md-sys-color-tertiary: #b3c8e8;
+  --md-sys-color-on-tertiary: #1c314b;
+  --md-sys-color-tertiary-container: #334863;
+  --md-sys-color-on-tertiary-container: #d3e4ff;
+
+  --md-sys-color-error: #ffb4ab;
+  --md-sys-color-on-error: #690005;
+
+  --md-sys-color-surface: #0e1514;
+  --md-sys-color-surface-container-lowest: #090f0f;
+  --md-sys-color-surface-container-low: #161d1d;
+  --md-sys-color-surface-container: #1a2121;
+  --md-sys-color-surface-container-high: #252b2b;
+  --md-sys-color-surface-container-highest: #303636;
+
+  --md-sys-color-on-surface: #dde4e3;
+  --md-sys-color-on-surface-variant: #bec9c8;
+  --md-sys-color-outline: #889392;
+  --md-sys-color-outline-variant: #3f4948;
+
+  --background: var(--md-sys-color-surface);
+  --foreground: var(--md-sys-color-on-surface);
+  --card: var(--md-sys-color-surface-container-low);
+  --card-foreground: var(--md-sys-color-on-surface);
+  --popover: var(--md-sys-color-surface-container);
+  --popover-foreground: var(--md-sys-color-on-surface);
+  --primary: var(--md-sys-color-primary);
+  --primary-foreground: var(--md-sys-color-on-primary);
+  --secondary: var(--md-sys-color-secondary-container);
+  --secondary-foreground: var(--md-sys-color-on-secondary-container);
+  --muted: var(--md-sys-color-surface-container-high);
+  --muted-foreground: var(--md-sys-color-on-surface-variant);
+  --accent: var(--md-sys-color-primary-container);
+  --accent-foreground: var(--md-sys-color-on-primary-container);
+  --destructive: var(--md-sys-color-error);
+  --border: var(--md-sys-color-outline-variant);
+  --input: var(--md-sys-color-outline);
+  --ring: var(--md-sys-color-primary);
+
+  --realm-form: #80d5d4;
+  --realm-form-foreground: #003737;
+  --realm-meaning: #ffb95f;
+  --realm-meaning-foreground: #462a00;
+  --realm-sound: #b3c8e8;
+  --realm-sound-foreground: #1c314b;
 }
 
 @layer base {
@@ -137,10 +207,13 @@
   }
   body {
     @apply bg-background text-foreground;
-    background-image:
-      radial-gradient(900px 420px at 0% -10%, oklch(0.9 0.04 80 / 0.7), transparent 55%),
-      linear-gradient(180deg, oklch(0.975 0.015 92), oklch(0.945 0.025 85));
+    background-image: radial-gradient(
+      960px 440px at 15% -12%,
+      color-mix(in srgb, var(--md-sys-color-primary-container) 42%, transparent),
+      transparent 60%
+    );
     min-height: 100vh;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   }
   html {
     @apply font-sans;
@@ -148,26 +221,28 @@
 }
 
 .font-display {
-  font-family: Fraunces, "Liberation Serif", "Noto Serif", "WenQuanYi Micro Hei", "Droid Sans Fallback", serif;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.font-specimen {
+  font-family: var(--font-specimen);
   font-weight: 600;
 }
 
-
-/* Realm accents: left rail + badge/progress hooks */
+/* M3 Tonal Realm Accents — replace heavy 3px left rails with soft tonal elevation */
 .realm-form {
   --realm: var(--realm-form);
   --realm-foreground: var(--realm-form-foreground);
-  border-left: 3px solid var(--realm-form);
 }
 .realm-meaning {
   --realm: var(--realm-meaning);
   --realm-foreground: var(--realm-meaning-foreground);
-  border-left: 3px solid var(--realm-meaning);
 }
 .realm-sound {
   --realm: var(--realm-sound);
   --realm-foreground: var(--realm-sound-foreground);
-  border-left: 3px solid var(--realm-sound);
 }
 .realm-dot {
   display: inline-block;
@@ -180,78 +255,77 @@
 .realm-meaning .realm-dot { background: var(--realm-meaning); }
 .realm-sound .realm-dot { background: var(--realm-sound); }
 .realm-badge {
-  background: color-mix(in oklch, var(--realm, var(--primary)) 18%, transparent);
+  background: color-mix(in srgb, var(--realm, var(--primary)) 14%, transparent);
   color: var(--realm, var(--primary));
+  border-color: transparent;
 }
 
 /* 单词潮汐 · 锁态灰青未开炉（非红叉）；开炉眉签轻闪 */
 .realm-locked {
-  --realm: oklch(0.55 0.03 200);
-  border-left: 3px solid oklch(0.62 0.035 200 / 0.55);
-  filter: saturate(0.55);
-  background: color-mix(in oklch, oklch(0.94 0.015 200) 55%, var(--card));
+  --realm: var(--md-sys-color-outline);
+  background: var(--md-sys-color-surface-container-low);
+  filter: saturate(0.65);
 }
 .realm-locked .realm-badge {
-  background: oklch(0.9 0.02 200 / 0.5);
-  color: oklch(0.42 0.04 200);
+  background: var(--md-sys-color-surface-container-highest);
+  color: var(--md-sys-color-on-surface-variant);
 }
 .realm-forge-open .realm-badge {
-  animation: realm-forge-flash 200ms ease-out;
+  animation: realm-forge-flash 260ms var(--md-sys-motion-easing-emphasized);
 }
 @keyframes realm-forge-flash {
   0% {
-    background: color-mix(in oklch, var(--realm, var(--primary)) 55%, transparent);
+    background: color-mix(in srgb, var(--realm, var(--primary)) 45%, transparent);
     color: var(--realm-foreground, var(--primary-foreground));
   }
   100% {
-    background: color-mix(in oklch, var(--realm, var(--primary)) 18%, transparent);
+    background: color-mix(in srgb, var(--realm, var(--primary)) 14%, transparent);
     color: var(--realm, var(--primary));
   }
 }
 
-/* —— 形界残片墙 (camp home) —— */
+/* —— 形界残片墙 (M3 Tonal Surface Stage) —— */
 .wall-stage {
-  min-height: 220px;
-  border: 1px solid color-mix(in oklch, var(--border) 70%, transparent);
+  min-height: 224px;
+  border: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 55%, transparent);
   background:
-    radial-gradient(ellipse 80% 60% at 50% 110%, oklch(0.7 0.04 220 / 0.14), transparent 70%),
-    linear-gradient(180deg, oklch(0.94 0.02 88), oklch(0.955 0.016 88));
+    radial-gradient(
+      ellipse 80% 55% at 50% 110%,
+      color-mix(in srgb, var(--md-sys-color-primary-container) 55%, transparent),
+      transparent 72%
+    ),
+    var(--md-sys-color-surface-container-low);
 }
 
-/* Cold wall: deeper paper fiber + faint form-realm tide line; no brick grid */
 .wall-stage-cold {
-  border-style: solid;
-  border-color: color-mix(in oklch, var(--border) 55%, transparent);
+  border-color: color-mix(in srgb, var(--md-sys-color-outline-variant) 45%, transparent);
   background:
-    repeating-linear-gradient(
-      90deg,
-      transparent 0,
-      transparent 11px,
-      oklch(0.88 0.02 80 / 0.045) 11px,
-      oklch(0.88 0.02 80 / 0.045) 12px
+    radial-gradient(
+      ellipse 70% 50% at 50% 105%,
+      color-mix(in srgb, var(--md-sys-color-primary-container) 40%, transparent),
+      transparent 68%
     ),
-    radial-gradient(ellipse 70% 50% at 50% 100%, oklch(0.72 0.035 200 / 0.1), transparent 65%),
-    linear-gradient(180deg, oklch(0.935 0.022 88), oklch(0.95 0.018 88));
+    var(--md-sys-color-surface-container-low);
 }
 
 .wall-tide-line {
   position: absolute;
-  left: 10%;
-  right: 10%;
-  top: 42%;
+  left: 12%;
+  right: 12%;
+  top: 44%;
   height: 1px;
   pointer-events: none;
   z-index: 0;
   background: linear-gradient(
     90deg,
     transparent,
-    color-mix(in oklch, var(--realm-form) 18%, transparent),
+    color-mix(in srgb, var(--realm-form) 22%, transparent),
     transparent
   );
-  opacity: 0.55;
+  opacity: 0.6;
 }
 .wall-stage:not(.wall-stage-cold) .wall-tide-line {
-  opacity: 0.22;
+  opacity: 0.25;
   top: auto;
   bottom: 52px;
 }
@@ -265,24 +339,26 @@
   width: 56px;
   height: 64px;
   position: relative;
-  opacity: 0.38;
+  opacity: 0.55;
 }
 .shard-silhouette-facet {
   display: block;
   width: 100%;
   height: 100%;
   clip-path: polygon(18% 8%, 82% 4%, 94% 48%, 72% 96%, 22% 92%, 6% 42%);
-  background:
-    linear-gradient(145deg, oklch(0.9 0.015 88 / 0.35), oklch(0.86 0.02 190 / 0.2));
-  border: 1px solid color-mix(in oklch, var(--realm-form) 22%, transparent);
-  box-shadow: inset 0 0 0 1px oklch(0.92 0.01 88 / 0.4);
+  background: linear-gradient(
+    145deg,
+    var(--md-sys-color-surface-container-lowest),
+    var(--md-sys-color-primary-container)
+  );
+  border: 1px solid color-mix(in srgb, var(--realm-form) 28%, transparent);
 }
 
 .far-shore-faint {
-  opacity: 0.45;
+  opacity: 0.5;
 }
 .far-shore-faint .far-label {
-  color: oklch(0.58 0.025 220 / 0.45);
+  color: var(--md-sys-color-outline);
 }
 
 .far-shore {
@@ -294,11 +370,16 @@
 }
 .far-shore-horizon {
   position: absolute;
-  left: 8%;
-  right: 8%;
+  left: 10%;
+  right: 10%;
   bottom: 18px;
   height: 1px;
-  background: linear-gradient(90deg, transparent, oklch(0.78 0.03 220), transparent);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--md-sys-color-outline-variant),
+    transparent
+  );
 }
 .far-shore-glow {
   position: absolute;
@@ -306,168 +387,156 @@
   right: 20%;
   bottom: 0;
   height: 40px;
-  background: radial-gradient(ellipse at 50% 100%, oklch(0.7 0.05 220 / 0.25), transparent 70%);
+  background: radial-gradient(
+    ellipse at 50% 100%,
+    color-mix(in srgb, var(--md-sys-color-primary) 16%, transparent),
+    transparent 70%
+  );
 }
 .far-dot {
   position: absolute;
   bottom: 22px;
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: oklch(0.65 0.04 220 / 0.45);
-  box-shadow: 0 0 8px oklch(0.7 0.05 220 / 0.35);
+  width: 6px;
+  height: 6px;
+  border-radius: 9999px;
+  background: color-mix(in srgb, var(--md-sys-color-primary) 45%, transparent);
 }
 .far-label {
   position: absolute;
   bottom: 4px;
   left: 50%;
   transform: translateX(-50%);
-  font-size: 10px;
-  letter-spacing: 0.08em;
-  color: oklch(0.55 0.03 220 / 0.7);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--md-sys-color-on-surface-variant);
   white-space: nowrap;
 }
 
 .shard {
   position: relative;
-  width: 72px;
-  height: 72px;
-  border-radius: 14px;
+  width: 76px;
+  height: 76px;
+  border-radius: 18px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-family: Fraunces, "Liberation Serif", "Noto Serif", serif;
+  font-family: var(--font-specimen);
   font-size: 14px;
   font-weight: 600;
   letter-spacing: -0.01em;
-  border: 1.5px solid transparent;
-  transition: transform 0.15s, box-shadow 0.2s, background 0.2s, opacity 0.25s;
+  border: 1px solid transparent;
+  transition:
+    transform 180ms var(--md-sys-motion-easing-emphasized),
+    box-shadow 180ms var(--md-sys-motion-easing-emphasized),
+    background-color 180ms var(--md-sys-motion-easing-emphasized);
   user-select: none;
   cursor: pointer;
   background: transparent;
   color: inherit;
 }
-.shard-word { line-height: 1.1; }
+.shard-word { line-height: 1.15; }
 .shard-aspect {
-  font-family: var(--font-sans), "Source Sans 3", sans-serif;
-  font-size: 9px;
+  font-family: var(--font-sans);
+  font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.04em;
   margin-top: 2px;
-  opacity: 0.7;
+  opacity: 0.72;
 }
 .shard.lit {
-  background: oklch(0.955 0.014 190);
-  border-color: oklch(0.78 0.035 190 / 0.55);
-  color: oklch(0.34 0.04 190);
-  box-shadow: none;
+  background: var(--md-sys-color-surface-container-lowest);
+  border-color: color-mix(in srgb, var(--realm-form) 35%, transparent);
+  color: var(--md-sys-color-on-primary-container);
+  box-shadow: 0 1px 3px rgba(0, 32, 32, 0.06);
 }
 .shard.lit.older {
-  background: oklch(0.945 0.01 190);
-  border-color: oklch(0.84 0.02 190 / 0.45);
-  color: oklch(0.42 0.03 190);
-  opacity: 0.88;
+  background: color-mix(in srgb, var(--md-sys-color-surface-container-lowest) 86%, var(--md-sys-color-surface-container));
+  border-color: var(--md-sys-color-outline-variant);
+  color: var(--md-sys-color-on-surface-variant);
 }
-.shard.lit:hover { transform: translateY(-2px); }
+.shard.lit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 106, 106, 0.12);
+}
 .shard.lit.new-today {
-  background: oklch(0.97 0.02 190);
+  background: var(--md-sys-color-primary-container);
   border-color: var(--realm-form);
-  opacity: 1;
-  /* 隐喻 C：今日新亮 · 近景 + 左缘 1–2px realm 光 */
-  box-shadow:
-    inset 2px 0 0 0 var(--realm-form),
-    0 0 0 1.5px color-mix(in oklch, var(--realm-form) 55%, transparent),
-    0 0 10px color-mix(in oklch, var(--realm-form) 22%, transparent);
+  color: var(--md-sys-color-on-primary-container);
+  box-shadow: 0 2px 10px color-mix(in srgb, var(--realm-form) 20%, transparent);
 }
 .shard-new-tag {
   position: absolute;
   top: -8px;
   right: -6px;
-  font-family: var(--font-sans), "Source Sans 3", sans-serif;
-  font-size: 9px;
+  font-family: var(--font-sans);
+  font-size: 10px;
   font-weight: 600;
   background: var(--primary);
   color: var(--primary-foreground);
-  padding: 2px 6px;
-  border-radius: 999px;
+  padding: 2px 7px;
+  border-radius: 9999px;
   white-space: nowrap;
 }
-/* Rare：成交印但未跨日亮灯 */
 .shard.faint-seal {
-  background: oklch(0.94 0.012 88);
-  border-color: oklch(0.88 0.015 88);
-  color: oklch(0.62 0.02 80);
-  opacity: 0.85;
+  background: var(--md-sys-color-surface-container);
+  border-color: var(--md-sys-color-outline-variant);
+  color: var(--md-sys-color-on-surface-variant);
+  opacity: 0.88;
 }
-.shard.faint-seal:hover { background: oklch(0.93 0.014 88); }
+.shard.faint-seal:hover {
+  background: var(--md-sys-color-surface-container-high);
+}
 .shard-seal {
   position: absolute;
-  bottom: 4px;
+  bottom: 5px;
   right: 5px;
-  width: 14px;
-  height: 14px;
-  border-radius: 3px;
-  background: oklch(0.55 0.12 40);
-  color: white;
-  font-family: var(--font-sans), "Source Sans 3", sans-serif;
-  font-size: 8px;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: var(--realm-meaning);
+  color: var(--realm-meaning-foreground);
+  font-family: var(--font-sans);
+  font-size: 9px;
   font-weight: 700;
   display: grid;
   place-items: center;
   line-height: 1;
-  box-shadow: 0 1px 3px oklch(0.4 0.08 40 / 0.3);
-}
-@keyframes shardSoftPulse {
-  0%, 100% {
-    box-shadow:
-      0 0 0 2px oklch(0.72 0.08 190 / 0.3),
-      0 0 16px oklch(0.65 0.08 190 / 0.25);
-  }
-  50% {
-    box-shadow:
-      0 0 0 3px oklch(0.72 0.08 190 / 0.45),
-      0 0 28px oklch(0.65 0.08 190 / 0.4);
-  }
 }
 
 .legend-swatch {
   display: inline-block;
   width: 10px;
   height: 10px;
-  border-radius: 3px;
+  border-radius: 9999px;
   vertical-align: -1px;
 }
-.legend-lit { background: oklch(0.72 0.05 190); }
-.legend-new {
-  background: oklch(0.72 0.08 190);
-  box-shadow: 0 0 6px oklch(0.72 0.08 190);
-}
-.legend-seal { background: oklch(0.55 0.12 40); }
-.legend-far {
-  background: oklch(0.78 0.03 220);
-  border-radius: 50%;
-}
+.legend-lit { background: color-mix(in srgb, var(--realm-form) 55%, transparent); }
+.legend-new { background: var(--realm-form); }
+.legend-seal { background: var(--realm-meaning); }
+.legend-far { background: var(--md-sys-color-outline); }
 
+/* M3 Modal Bottom Sheet */
 .shard-sheet-overlay {
   position: fixed;
   inset: 0;
   z-index: 200;
-  background: oklch(0.2 0.02 60 / 0.35);
+  background: rgba(14, 21, 20, 0.36);
+  backdrop-filter: blur(2px);
   display: flex;
   align-items: flex-end;
   justify-content: center;
   padding: 16px;
 }
 .shard-sheet {
-  background: var(--card);
-  border-radius: 16px 16px 12px 12px;
-  width: min(420px, 100%);
+  background: var(--md-sys-color-surface-container-lowest);
+  border-radius: 28px 28px 20px 20px;
+  width: min(440px, 100%);
   max-height: 85vh;
   overflow: auto;
-  box-shadow: 0 20px 50px oklch(0.2 0.02 60 / 0.25);
-  padding: 20px 22px 24px;
-  animation: shardSheetIn 0.22s ease-out;
+  box-shadow: 0 12px 36px rgba(14, 21, 20, 0.22);
+  padding: 16px 24px 24px;
+  animation: shardSheetIn 240ms var(--md-sys-motion-easing-emphasized);
 }
 @keyframes shardSheetIn {
   from { transform: translateY(24px); opacity: 0; }
@@ -475,37 +544,41 @@
 }
 
 @media (max-width: 640px) {
-  .shard { width: 64px; height: 64px; font-size: 13px; }
+  .shard { width: 66px; height: 66px; font-size: 13px; border-radius: 16px; }
 }
 
-
-/* —— 潮汐练功台 (review ritual) —— */
+/* —— 潮汐练功台 (M3 Focus Stage) —— */
 .tide-beach {
   background: transparent;
 }
 .tide-stage {
   width: 100%;
-  border-left: 3px solid var(--realm-form);
-  background: var(--card);
-  box-shadow:
-    0 1px 2px oklch(0.4 0.02 60 / 0.04),
-    0 12px 32px oklch(0.4 0.02 60 / 0.06);
+  background: var(--md-sys-color-surface-container-lowest);
+  border: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 55%, transparent);
+  box-shadow: 0 2px 12px rgba(0, 32, 32, 0.05);
 }
 .tide-gloss {
-  font-family: Fraunces, "Liberation Serif", "Noto Serif", "WenQuanYi Micro Hei", serif;
-  font-size: clamp(1.85rem, 4.5vw, 2.6rem);
+  font-family: var(--font-heading);
+  font-size: clamp(1.85rem, 4.5vw, 2.5rem);
   font-weight: 600;
   letter-spacing: -0.02em;
-  line-height: 1.2;
+  line-height: 1.25;
 }
 .tide-cloze {
-  font-family: Fraunces, "Liberation Serif", "Noto Serif", serif;
+  font-family: var(--font-specimen);
   font-size: clamp(1.25rem, 2.8vw, 1.65rem);
   line-height: 1.55;
   letter-spacing: -0.01em;
 }
 .tide-grade-dock {
   margin-top: auto;
-  padding-top: 0.5rem;
-  border-top: 1px solid color-mix(in oklch, var(--border) 80%, transparent);
+  padding-top: 0.75rem;
+  border-top: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 60%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }

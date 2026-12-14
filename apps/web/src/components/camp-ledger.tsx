@@ -69,9 +69,9 @@ export function CampLedger({ floor }: { floor: CampLedgerFloor }) {
   ];
 
   return (
-    <details className="group rounded-xl border border-border bg-card/80 open:bg-card">
-      <summary className="flex cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 text-sm [&::-webkit-details-marker]:hidden">
-        <span className="flex flex-wrap items-center gap-2">
+    <details className="group rounded-3xl border border-border/55 bg-[var(--md-sys-color-surface-container-low)] transition-colors open:bg-card">
+      <summary className="flex cursor-pointer list-none items-center justify-between gap-3 px-6 py-4 text-sm [&::-webkit-details-marker]:hidden">
+        <span className="flex flex-wrap items-center gap-2.5">
           <Badge variant="secondary">营地账本</Badge>
           {cold ? (
             <span className="text-muted-foreground">
@@ -84,13 +84,19 @@ export function CampLedger({ floor }: { floor: CampLedgerFloor }) {
             </span>
           )}
         </span>
-        <span className="text-muted-foreground group-open:hidden">展开</span>
-        <span className="hidden text-muted-foreground group-open:inline">收起</span>
+        <span className="rounded-full bg-card/80 px-3 py-1 text-xs font-medium text-primary group-open:hidden">
+          展开
+        </span>
+        <span className="hidden rounded-full bg-secondary px-3 py-1 text-xs font-medium text-secondary-foreground group-open:inline">
+          收起
+        </span>
       </summary>
-      <div className="space-y-4 border-t border-border px-4 py-4">
+      <div className="space-y-5 border-t border-border/50 px-6 py-5">
         <div>
-          <div className="mb-2 flex flex-wrap items-center gap-2">
-            <p className="text-xs tracking-wide text-muted-foreground uppercase">营地进度</p>
+          <div className="mb-3 flex flex-wrap items-center gap-2">
+            <p className="text-xs font-semibold tracking-wide text-muted-foreground uppercase">
+              营地进度
+            </p>
             <Badge variant="outline">{sourceLabel}</Badge>
             {state.status === "ready" ? (
               <span className="text-xs text-muted-foreground">
@@ -103,7 +109,7 @@ export function CampLedger({ floor }: { floor: CampLedgerFloor }) {
             ) : null}
           </div>
           {cold ? (
-            <Card size="sm">
+            <Card size="sm" className="bg-[var(--md-sys-color-surface-container-low)] shadow-none">
               <CardHeader>
                 <CardDescription>学徒进度</CardDescription>
                 <CardTitle className="font-display text-2xl">还没开始</CardTitle>
@@ -115,34 +121,46 @@ export function CampLedger({ floor }: { floor: CampLedgerFloor }) {
           ) : (
             <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
               {camp.map((stat) => (
-                <Card key={stat.label} size="sm">
+                <Card
+                  key={stat.label}
+                  size="sm"
+                  className="bg-[var(--md-sys-color-surface-container-low)] shadow-none"
+                >
                   <CardHeader>
                     <CardDescription>{stat.label}</CardDescription>
-                    <CardTitle className="font-display text-3xl tabular-nums">{stat.value}</CardTitle>
+                    <CardTitle className="font-display text-3xl tabular-nums">
+                      {stat.value}
+                    </CardTitle>
                   </CardHeader>
-                  <CardContent className="text-muted-foreground">{stat.note}</CardContent>
+                  <CardContent className="text-xs text-muted-foreground">{stat.note}</CardContent>
                 </Card>
               ))}
             </div>
           )}
         </div>
         <div>
-          <p className="mb-2 text-xs tracking-wide text-muted-foreground uppercase">
+          <p className="mb-3 text-xs font-semibold tracking-wide text-muted-foreground uppercase">
             常用词表 · {floor.license}
           </p>
           <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
             {stats.map((stat) => (
-              <Card key={stat.label} size="sm">
+              <Card
+                key={stat.label}
+                size="sm"
+                className="bg-[var(--md-sys-color-surface-container-low)] shadow-none"
+              >
                 <CardHeader>
                   <CardDescription>{stat.label}</CardDescription>
-                  <CardTitle className="font-display text-3xl tabular-nums">{stat.value}</CardTitle>
+                  <CardTitle className="font-display text-3xl tabular-nums">
+                    {stat.value}
+                  </CardTitle>
                 </CardHeader>
-                <CardContent className="text-muted-foreground">{stat.note}</CardContent>
+                <CardContent className="text-xs text-muted-foreground">{stat.note}</CardContent>
               </Card>
             ))}
           </div>
         </div>
-        <p className="text-sm text-muted-foreground">
+        <p className="text-xs text-muted-foreground">
           进度来自你在日课、潮汐和市集里的练习。
         </p>
       </div>

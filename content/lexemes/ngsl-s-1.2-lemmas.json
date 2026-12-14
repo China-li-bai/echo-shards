@@ -705,12 +705,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 51,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "adverb"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_mean",
@@ -718,12 +719,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 52,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "core-verb"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_out",
@@ -731,12 +733,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 53,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "adverb"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_see",
@@ -744,12 +747,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 54,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "core-verb"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_thing",
@@ -757,12 +761,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 55,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "noun"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_yes",
@@ -770,12 +775,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 56,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "discourse"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_when",
@@ -783,12 +789,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 57,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "wh"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_really",
@@ -796,12 +803,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 58,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "adverb"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_want",
@@ -809,12 +817,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 59,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "core-verb"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_come",
@@ -822,12 +831,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 60,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "core-verb"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_now",
@@ -835,12 +845,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 61,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "adverb"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_some",
@@ -848,12 +859,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 62,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "quantifier"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_good",
@@ -861,12 +873,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 63,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "adjective"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_from",
@@ -874,12 +887,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 64,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "preposition"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_time",
@@ -887,12 +901,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 65,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "noun"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_people",
@@ -900,12 +915,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 66,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "noun"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_very",
@@ -913,12 +929,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 67,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "adverb"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_yeah",
@@ -926,12 +943,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 68,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "discourse"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_make",
@@ -939,12 +957,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 69,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "core-verb"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_look",
@@ -952,12 +971,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 70,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "core-verb"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_two",
@@ -965,12 +985,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 71,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "number"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_take",
@@ -978,12 +999,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 72,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "core-verb"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_here",
@@ -991,12 +1013,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 73,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "adverb"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_which",
@@ -1004,12 +1027,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 74,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "wh"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_could",
@@ -1017,12 +1041,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 75,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "modal"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_work",
@@ -1030,12 +1055,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 76,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "core-verb"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_more",
@@ -1043,12 +1069,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 77,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "quantifier"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_who",
@@ -1056,12 +1083,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 78,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "wh"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_other",
@@ -1069,12 +1097,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 79,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "adjective"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_laugh",
@@ -1082,12 +1111,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 80,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "core-verb"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_where",
@@ -1095,12 +1125,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 81,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "wh"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_use",
@@ -1108,12 +1139,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 82,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "core-verb"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_something",
@@ -1121,12 +1153,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 83,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "pronoun"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_how",
@@ -1134,12 +1167,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 84,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "wh"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_back",
@@ -1147,12 +1181,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 85,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "adverb"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_year",
@@ -1160,12 +1195,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 86,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "noun"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_by",
@@ -1173,12 +1209,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 87,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "preposition"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_any",
@@ -1186,12 +1223,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 88,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "quantifier"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_lot",
@@ -1199,12 +1237,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 89,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "quantifier"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_way",
@@ -1212,12 +1251,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 90,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "noun"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_put",
@@ -1225,12 +1265,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 91,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "core-verb"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_down",
@@ -1238,12 +1279,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 92,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "adverb"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_give",
@@ -1251,12 +1293,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 93,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "core-verb"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_sort",
@@ -1264,12 +1307,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 94,
-    "cefr_est": null,
+    "cefr_est": "A2",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "discourse"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_three",
@@ -1277,12 +1321,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 95,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "number"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_much",
@@ -1290,12 +1335,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 96,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "quantifier"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_actually",
@@ -1303,12 +1349,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 97,
-    "cefr_est": null,
+    "cefr_est": "A2",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "discourse"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_need",
@@ -1316,12 +1363,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 98,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "core-verb"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_talk",
@@ -1329,12 +1377,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 99,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "core-verb"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_kind",
@@ -1342,12 +1391,13 @@
     "lang": "en",
     "pack_id": "ngsl-s-1.2",
     "freq_rank": 100,
-    "cefr_est": null,
+    "cefr_est": "A1",
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "noun"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_tell",
@@ -1358,9 +1408,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_only",
@@ -1371,9 +1422,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_should",
@@ -1384,9 +1436,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_over",
@@ -1397,9 +1450,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_little",
@@ -1410,9 +1464,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_day",
@@ -1423,9 +1478,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_into",
@@ -1436,9 +1492,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_bit",
@@ -1449,9 +1506,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_try",
@@ -1462,9 +1520,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_why",
@@ -1475,9 +1534,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_okay",
@@ -1488,9 +1548,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_off",
@@ -1501,9 +1562,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_first",
@@ -1514,9 +1576,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_than",
@@ -1527,9 +1590,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_too",
@@ -1540,9 +1604,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_five",
@@ -1553,9 +1618,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_let",
@@ -1566,9 +1632,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_call",
@@ -1579,9 +1646,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_four",
@@ -1592,9 +1660,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_last",
@@ -1605,9 +1674,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_start",
@@ -1618,9 +1688,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_quite",
@@ -1631,9 +1702,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_still",
@@ -1644,9 +1716,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_find",
@@ -1657,9 +1730,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_probably",
@@ -1670,9 +1744,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_even",
@@ -1683,9 +1758,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_might",
@@ -1696,9 +1772,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_through",
@@ -1709,9 +1786,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_point",
@@ -1722,9 +1800,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_anything",
@@ -1735,9 +1814,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_laughter",
@@ -1748,9 +1828,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_week",
@@ -1761,9 +1842,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_before",
@@ -1774,9 +1856,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_again",
@@ -1787,9 +1870,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_problem",
@@ -1800,9 +1884,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_never",
@@ -1813,9 +1898,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_same",
@@ -1826,9 +1912,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_big",
@@ -1839,9 +1926,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_feel",
@@ -1852,9 +1940,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_ask",
@@ -1865,9 +1954,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_question",
@@ -1878,9 +1968,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_also",
@@ -1891,9 +1982,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_different",
@@ -1904,9 +1996,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_sure",
@@ -1917,9 +2010,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_long",
@@ -1930,9 +2024,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_always",
@@ -1943,9 +2038,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_school",
@@ -1956,9 +2052,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_happen",
@@ -1969,9 +2066,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_course",
@@ -1982,9 +2080,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_keep",
@@ -1995,9 +2094,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_another",
@@ -2008,9 +2108,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_nice",
@@ -2021,9 +2122,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_read",
@@ -2034,9 +2136,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_hundred",
@@ -2047,9 +2150,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_leave",
@@ -2060,9 +2164,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_many",
@@ -2073,9 +2178,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_after",
@@ -2086,9 +2192,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_thank",
@@ -2099,9 +2206,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_meet",
@@ -2112,9 +2220,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_stuff",
@@ -2125,9 +2234,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_end",
@@ -2138,9 +2248,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_number",
@@ -2151,9 +2262,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_hear",
@@ -2164,9 +2276,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_next",
@@ -2177,9 +2290,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_six",
@@ -2190,9 +2304,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_pay",
@@ -2203,9 +2318,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_money",
@@ -2216,9 +2332,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_place",
@@ -2229,9 +2346,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_remember",
@@ -2242,9 +2360,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_maybe",
@@ -2255,9 +2374,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_old",
@@ -2268,9 +2388,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_test",
@@ -2281,9 +2402,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_home",
@@ -2294,9 +2416,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_change",
@@ -2307,9 +2430,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_though",
@@ -2320,9 +2444,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_house",
@@ -2333,9 +2458,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_new",
@@ -2346,9 +2472,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_live",
@@ -2359,9 +2486,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_part",
@@ -2372,9 +2500,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_kid",
@@ -2385,9 +2514,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_interest",
@@ -2398,9 +2528,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_around",
@@ -2411,9 +2542,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_write",
@@ -2424,9 +2556,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_most",
@@ -2437,9 +2570,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_move",
@@ -2450,9 +2584,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_every",
@@ -2463,9 +2598,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_today",
@@ -2476,9 +2612,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_twenty",
@@ -2489,9 +2626,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_else",
@@ -2502,9 +2640,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_anyway",
@@ -2515,9 +2654,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_child",
@@ -2528,9 +2668,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_buy",
@@ -2541,9 +2682,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_fact",
@@ -2554,9 +2696,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_play",
@@ -2567,9 +2710,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_great",
@@ -2580,9 +2724,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_job",
@@ -2593,9 +2738,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_seem",
@@ -2606,9 +2752,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_man",
@@ -2619,9 +2766,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_night",
@@ -2632,9 +2780,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_away",
@@ -2645,9 +2794,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_pound",
@@ -2658,9 +2808,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_issue",
@@ -2671,9 +2822,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_own",
@@ -2684,9 +2836,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_area",
@@ -2697,9 +2850,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_half",
@@ -2710,9 +2864,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_bad",
@@ -2723,9 +2878,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_round",
@@ -2736,9 +2892,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_eight",
@@ -2749,9 +2906,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_help",
@@ -2762,9 +2920,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_ten",
@@ -2775,9 +2934,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_whole",
@@ -2788,9 +2948,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_everything",
@@ -2801,9 +2962,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_minute",
@@ -2814,9 +2976,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_may",
@@ -2827,9 +2990,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_whether",
@@ -2840,9 +3004,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_student",
@@ -2853,9 +3018,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_guess",
@@ -2866,9 +3032,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_whatever",
@@ -2879,9 +3046,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_car",
@@ -2892,9 +3060,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_sit",
@@ -2905,9 +3074,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_bring",
@@ -2918,9 +3088,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_book",
@@ -2931,9 +3102,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_name",
@@ -2944,9 +3116,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_run",
@@ -2957,9 +3130,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_show",
@@ -2970,9 +3144,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_word",
@@ -2983,9 +3158,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_suppose",
@@ -2996,9 +3172,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_morning",
@@ -3009,9 +3186,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_must",
@@ -3022,9 +3200,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_understand",
@@ -3035,9 +3214,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_month",
@@ -3048,9 +3228,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_both",
@@ -3061,9 +3242,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_idea",
@@ -3074,9 +3256,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_seven",
@@ -3087,9 +3270,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_pretty",
@@ -3100,9 +3284,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_somebody",
@@ -3113,9 +3298,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_able",
@@ -3126,9 +3312,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_item",
@@ -3139,9 +3326,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_hour",
@@ -3152,9 +3340,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_side",
@@ -3165,9 +3354,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_enough",
@@ -3178,9 +3368,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_ever",
@@ -3191,9 +3382,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_important",
@@ -3204,9 +3396,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_late",
@@ -3217,9 +3410,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_turn",
@@ -3230,9 +3424,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_between",
@@ -3243,9 +3438,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_thousand",
@@ -3256,9 +3452,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_few",
@@ -3269,9 +3466,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_term",
@@ -3282,9 +3480,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_life",
@@ -3295,9 +3494,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_nine",
@@ -3308,9 +3508,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_believe",
@@ -3321,9 +3522,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_far",
@@ -3334,9 +3536,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_sorry",
@@ -3347,9 +3550,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_set",
@@ -3360,9 +3564,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_thirty",
@@ -3373,9 +3578,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_nothing",
@@ -3386,9 +3592,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_case",
@@ -3399,9 +3606,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_real",
@@ -3412,9 +3620,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_second",
@@ -3425,9 +3634,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_mind",
@@ -3438,9 +3648,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_woman",
@@ -3451,9 +3662,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_guy",
@@ -3464,9 +3676,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_each",
@@ -3477,9 +3690,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_hard",
@@ -3490,9 +3704,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_couple",
@@ -3503,9 +3718,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_love",
@@ -3516,9 +3732,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_speak",
@@ -3529,9 +3746,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_group",
@@ -3542,9 +3760,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_together",
@@ -3555,9 +3774,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_high",
@@ -3568,9 +3788,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_friend",
@@ -3581,9 +3802,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_build",
@@ -3594,9 +3816,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_family",
@@ -3607,9 +3830,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_watch",
@@ -3620,9 +3844,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_country",
@@ -3633,9 +3858,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_plan",
@@ -3646,9 +3872,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_fifty",
@@ -3659,9 +3886,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_send",
@@ -3672,9 +3900,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_obviously",
@@ -3685,9 +3914,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_reason",
@@ -3698,9 +3928,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_yet",
@@ -3711,9 +3942,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_walk",
@@ -3724,9 +3956,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_either",
@@ -3737,9 +3970,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_wait",
@@ -3750,9 +3984,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_already",
@@ -3763,9 +3998,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_person",
@@ -3776,9 +4012,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_open",
@@ -3789,9 +4026,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_once",
@@ -3802,9 +4040,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_report",
@@ -3815,9 +4054,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_deal",
@@ -3828,9 +4068,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_stop",
@@ -3841,9 +4082,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_hand",
@@ -3854,9 +4096,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_alright",
@@ -3867,9 +4110,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_example",
@@ -3880,9 +4124,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_cause",
@@ -3893,9 +4138,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_information",
@@ -3906,9 +4152,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_please",
@@ -3919,9 +4166,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_exactly",
@@ -3932,9 +4180,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_ago",
@@ -3945,9 +4194,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_room",
@@ -3958,9 +4208,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_answer",
@@ -3971,9 +4222,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_spend",
@@ -3984,9 +4236,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_stay",
@@ -3997,9 +4250,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_rather",
@@ -4010,9 +4264,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_certainly",
@@ -4023,9 +4278,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_breath",
@@ -4036,9 +4292,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_while",
@@ -4049,9 +4306,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_everybody",
@@ -4062,9 +4320,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_clear",
@@ -4075,9 +4334,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_eat",
@@ -4088,9 +4348,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_perhaps",
@@ -4101,9 +4362,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_early",
@@ -4114,9 +4376,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_care",
@@ -4127,9 +4390,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_pick",
@@ -4140,9 +4404,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_type",
@@ -4153,9 +4418,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_matter",
@@ -4166,9 +4432,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_such",
@@ -4179,9 +4446,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_until",
@@ -4192,9 +4460,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_hope",
@@ -4205,9 +4474,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_level",
@@ -4218,9 +4488,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_small",
@@ -4231,9 +4502,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_line",
@@ -4244,9 +4516,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_close",
@@ -4257,9 +4530,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_phone",
@@ -4270,9 +4544,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_least",
@@ -4283,9 +4558,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_under",
@@ -4296,9 +4572,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_someone",
@@ -4309,9 +4586,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_system",
@@ -4322,9 +4600,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_cost",
@@ -4335,9 +4614,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_state",
@@ -4348,9 +4628,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_sometimes",
@@ -4361,9 +4642,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_paper",
@@ -4374,9 +4656,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_top",
@@ -4387,9 +4670,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_since",
@@ -4400,9 +4684,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_concern",
@@ -4413,9 +4698,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_true",
@@ -4426,9 +4712,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_order",
@@ -4439,9 +4726,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_government",
@@ -4452,9 +4740,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_sound",
@@ -4465,9 +4754,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_tomorrow",
@@ -4478,9 +4768,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_service",
@@ -4491,9 +4782,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_wrong",
@@ -4504,9 +4796,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_lose",
@@ -4517,9 +4810,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_easy",
@@ -4530,9 +4824,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_water",
@@ -4543,9 +4838,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_program",
@@ -4556,9 +4852,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_parent",
@@ -4569,9 +4866,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_break",
@@ -4582,9 +4880,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_agree",
@@ -4595,9 +4894,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_business",
@@ -4608,9 +4908,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_within",
@@ -4621,9 +4922,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_door",
@@ -4634,9 +4936,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_sense",
@@ -4647,9 +4950,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_drive",
@@ -4660,9 +4964,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_stand",
@@ -4673,9 +4978,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_basically",
@@ -4686,9 +4992,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_process",
@@ -4699,9 +5006,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_hold",
@@ -4712,9 +5020,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_cut",
@@ -4725,9 +5034,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_moment",
@@ -4738,9 +5048,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_girl",
@@ -4751,9 +5062,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_past",
@@ -4764,9 +5076,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_without",
@@ -4777,9 +5090,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_learn",
@@ -4790,9 +5104,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_young",
@@ -4803,9 +5118,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_anybody",
@@ -4816,9 +5132,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_teacher",
@@ -4829,9 +5146,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_become",
@@ -4842,9 +5160,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_member",
@@ -4855,9 +5174,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_train",
@@ -4868,9 +5188,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_class",
@@ -4881,9 +5202,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_forty",
@@ -4894,9 +5216,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_company",
@@ -4907,9 +5230,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_begin",
@@ -4920,9 +5244,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_fine",
@@ -4933,9 +5258,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_support",
@@ -4946,9 +5272,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_world",
@@ -4959,9 +5286,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_head",
@@ -4972,9 +5300,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_nineteen",
@@ -4985,9 +5314,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_dad",
@@ -4998,9 +5328,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_view",
@@ -5011,9 +5342,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_decide",
@@ -5024,9 +5356,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_finish",
@@ -5037,9 +5370,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_expect",
@@ -5050,9 +5384,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_particular",
@@ -5063,9 +5398,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_percent",
@@ -5076,9 +5412,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_shop",
@@ -5089,9 +5426,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_situation",
@@ -5102,9 +5440,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_involve",
@@ -5115,9 +5454,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_check",
@@ -5128,9 +5468,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_along",
@@ -5141,9 +5482,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_full",
@@ -5154,9 +5496,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_form",
@@ -5167,9 +5510,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_sell",
@@ -5180,9 +5524,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_story",
@@ -5193,9 +5538,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_certain",
@@ -5206,9 +5552,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_local",
@@ -5219,9 +5566,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_ring",
@@ -5232,9 +5580,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_figure",
@@ -5245,9 +5594,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_twelve",
@@ -5258,9 +5608,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_wonder",
@@ -5271,9 +5622,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_boy",
@@ -5284,9 +5636,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_usually",
@@ -5297,9 +5650,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_public",
@@ -5310,9 +5664,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_less",
@@ -5323,9 +5678,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_worry",
@@ -5336,9 +5692,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_yesterday",
@@ -5349,9 +5706,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_funny",
@@ -5362,9 +5720,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_road",
@@ -5375,9 +5734,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_discussion",
@@ -5388,9 +5748,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_front",
@@ -5401,9 +5762,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_record",
@@ -5414,9 +5776,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_across",
@@ -5427,9 +5790,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_absolutely",
@@ -5440,9 +5804,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_short",
@@ -5453,9 +5818,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_policy",
@@ -5466,9 +5832,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_difficult",
@@ -5479,9 +5846,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_teach",
@@ -5492,9 +5860,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_mine",
@@ -5505,9 +5874,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_piece",
@@ -5518,9 +5888,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_provide",
@@ -5531,9 +5902,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_comment",
@@ -5544,9 +5916,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_cover",
@@ -5557,9 +5930,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_mother",
@@ -5570,9 +5944,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_almost",
@@ -5583,9 +5958,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_list",
@@ -5596,9 +5972,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_difference",
@@ -5609,9 +5986,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_ninety",
@@ -5622,9 +6000,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_against",
@@ -5635,9 +6014,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_forget",
@@ -5648,9 +6028,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_page",
@@ -5661,9 +6042,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_light",
@@ -5674,9 +6056,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_happy",
@@ -5687,9 +6070,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_yourself",
@@ -5700,9 +6084,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_myself",
@@ -5713,9 +6098,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_dollar",
@@ -5726,9 +6112,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_cough",
@@ -5739,9 +6126,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_tape",
@@ -5752,9 +6140,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_allow",
@@ -5765,9 +6154,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_wear",
@@ -5778,9 +6168,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_forward",
@@ -5791,9 +6182,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_follow",
@@ -5804,9 +6196,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_experience",
@@ -5817,9 +6210,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_clock",
@@ -5830,9 +6224,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_listen",
@@ -5843,9 +6238,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_decision",
@@ -5856,9 +6252,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_mention",
@@ -5869,9 +6266,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_somewhere",
@@ -5882,9 +6280,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_eighty",
@@ -5895,9 +6294,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_bloody",
@@ -5908,9 +6308,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_age",
@@ -5921,9 +6322,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_outside",
@@ -5934,9 +6336,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_letter",
@@ -5947,9 +6350,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_during",
@@ -5960,9 +6364,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_language",
@@ -5973,9 +6378,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_card",
@@ -5986,9 +6392,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_large",
@@ -5999,9 +6406,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_stick",
@@ -6012,9 +6420,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_base",
@@ -6025,9 +6434,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_picture",
@@ -6038,9 +6448,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_table",
@@ -6051,9 +6462,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_enjoy",
@@ -6064,9 +6476,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_party",
@@ -6077,9 +6490,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_continue",
@@ -6090,9 +6504,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_pass",
@@ -6103,9 +6518,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_add",
@@ -6116,9 +6532,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_sixty",
@@ -6129,9 +6546,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_often",
@@ -6142,9 +6560,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_fall",
@@ -6155,9 +6574,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_grow",
@@ -6168,9 +6588,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_general",
@@ -6181,9 +6602,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_drink",
@@ -6194,9 +6616,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_carry",
@@ -6207,9 +6630,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_response",
@@ -6220,9 +6644,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_price",
@@ -6233,9 +6658,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_include",
@@ -6246,9 +6672,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_bed",
@@ -6259,9 +6686,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_position",
@@ -6272,9 +6700,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_soon",
@@ -6285,9 +6714,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_suggest",
@@ -6298,9 +6728,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_office",
@@ -6311,9 +6742,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_possible",
@@ -6324,9 +6756,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_fifteen",
@@ -6337,9 +6770,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_sign",
@@ -6350,9 +6784,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_face",
@@ -6363,9 +6798,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_draw",
@@ -6376,9 +6812,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_low",
@@ -6389,9 +6826,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_although",
@@ -6402,9 +6840,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_dog",
@@ -6415,9 +6854,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_present",
@@ -6428,9 +6868,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_amount",
@@ -6441,9 +6882,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_market",
@@ -6454,9 +6896,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_sing",
@@ -6467,9 +6910,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_save",
@@ -6480,9 +6924,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_game",
@@ -6493,9 +6938,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_lovely",
@@ -6506,9 +6952,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_choice",
@@ -6519,9 +6966,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_ready",
@@ -6532,9 +6980,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_food",
@@ -6545,9 +6994,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_die",
@@ -6558,9 +7008,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_health",
@@ -6571,9 +7022,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_color",
@@ -6584,9 +7036,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_community",
@@ -6597,9 +7050,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_miss",
@@ -6610,9 +7064,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_mathematics",
@@ -6623,9 +7078,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_address",
@@ -6636,9 +7092,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_town",
@@ -6649,9 +7106,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_win",
@@ -6662,9 +7120,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_foot",
@@ -6675,9 +7134,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_raise",
@@ -6688,9 +7148,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_discuss",
@@ -6701,9 +7162,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_committee",
@@ -6714,9 +7176,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_pull",
@@ -6727,9 +7190,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_box",
@@ -6740,9 +7204,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_dear",
@@ -6753,9 +7218,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_consider",
@@ -6766,9 +7232,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_rest",
@@ -6779,9 +7246,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_increase",
@@ -6792,9 +7260,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_nobody",
@@ -6805,9 +7274,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_computer",
@@ -6818,9 +7288,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_budget",
@@ -6831,9 +7302,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_fun",
@@ -6844,9 +7316,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_depend",
@@ -6857,9 +7330,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_particularly",
@@ -6870,9 +7344,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_study",
@@ -6883,9 +7358,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_tonight",
@@ -6896,9 +7372,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_everyone",
@@ -6909,9 +7386,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_afternoon",
@@ -6922,9 +7400,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_notice",
@@ -6935,9 +7414,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_baby",
@@ -6948,9 +7428,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_chance",
@@ -6961,9 +7442,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_standard",
@@ -6974,9 +7456,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_especially",
@@ -6987,9 +7470,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_middle",
@@ -7000,9 +7484,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_press",
@@ -7013,9 +7498,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_till",
@@ -7026,9 +7512,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_million",
@@ -7039,9 +7526,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_seventy",
@@ -7052,9 +7540,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_city",
@@ -7065,9 +7554,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_realize",
@@ -7078,9 +7568,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_score",
@@ -7091,9 +7582,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_weekend",
@@ -7104,9 +7596,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_black",
@@ -7117,9 +7610,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_lead",
@@ -7130,9 +7624,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_result",
@@ -7143,9 +7638,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_fit",
@@ -7156,9 +7652,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_staff",
@@ -7169,9 +7666,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_control",
@@ -7182,9 +7680,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_definitely",
@@ -7195,9 +7694,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_conversation",
@@ -7208,9 +7708,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_further",
@@ -7221,9 +7722,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_straight",
@@ -7234,9 +7736,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_free",
@@ -7247,9 +7750,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_shall",
@@ -7260,9 +7764,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_develop",
@@ -7273,9 +7778,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_college",
@@ -7286,9 +7792,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_opportunity",
@@ -7299,9 +7806,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_near",
@@ -7312,9 +7820,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_ought",
@@ -7325,9 +7834,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_per",
@@ -7338,9 +7848,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_bear",
@@ -7351,9 +7862,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_offer",
@@ -7364,9 +7876,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_date",
@@ -7377,9 +7890,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_grade",
@@ -7390,9 +7904,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_toward",
@@ -7403,9 +7918,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_war",
@@ -7416,9 +7932,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_throw",
@@ -7429,9 +7946,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_major",
@@ -7442,9 +7960,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_charge",
@@ -7455,9 +7974,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_rate",
@@ -7468,9 +7988,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_individual",
@@ -7481,9 +8002,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_music",
@@ -7494,9 +8016,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_doctor",
@@ -7507,9 +8030,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_husband",
@@ -7520,9 +8044,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_force",
@@ -7533,9 +8058,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_load",
@@ -7546,9 +8072,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_effect",
@@ -7559,9 +8086,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_wish",
@@ -7572,9 +8100,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_team",
@@ -7585,9 +8114,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_eleven",
@@ -7598,9 +8128,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_worth",
@@ -7611,9 +8142,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_brief",
@@ -7624,9 +8156,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_law",
@@ -7637,9 +8170,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_unless",
@@ -7650,9 +8184,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_future",
@@ -7663,9 +8198,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_behind",
@@ -7676,9 +8212,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_white",
@@ -7689,9 +8226,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_site",
@@ -7702,9 +8240,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_special",
@@ -7715,9 +8254,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_main",
@@ -7728,9 +8268,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_trouble",
@@ -7741,9 +8282,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_project",
@@ -7754,9 +8296,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_father",
@@ -7767,9 +8310,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_quality",
@@ -7780,9 +8324,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_themselves",
@@ -7793,9 +8338,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_sleep",
@@ -7806,9 +8352,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_share",
@@ -7819,9 +8366,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_available",
@@ -7832,9 +8380,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_hit",
@@ -7845,9 +8394,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_fair",
@@ -7858,9 +8408,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_news",
@@ -7871,9 +8422,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_strong",
@@ -7884,9 +8436,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_bottom",
@@ -7897,9 +8450,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_note",
@@ -7910,9 +8464,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_step",
@@ -7923,9 +8478,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_subject",
@@ -7936,9 +8492,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_clean",
@@ -7949,9 +8506,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_wife",
@@ -7962,9 +8520,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_machine",
@@ -7975,9 +8534,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_cool",
@@ -7988,9 +8548,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_drop",
@@ -8001,9 +8562,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_land",
@@ -8014,9 +8576,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_period",
@@ -8027,9 +8590,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_bother",
@@ -8040,9 +8604,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_development",
@@ -8053,9 +8618,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_detail",
@@ -8066,9 +8632,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_power",
@@ -8079,9 +8646,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_marry",
@@ -8092,9 +8660,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_tax",
@@ -8105,9 +8674,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_benefit",
@@ -8118,9 +8688,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_imagine",
@@ -8131,9 +8702,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_cold",
@@ -8144,9 +8716,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_vote",
@@ -8157,9 +8730,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_hang",
@@ -8170,9 +8744,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_education",
@@ -8183,9 +8758,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_anyone",
@@ -8196,9 +8772,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_national",
@@ -8209,9 +8786,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_fire",
@@ -8222,9 +8800,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_council",
@@ -8235,9 +8814,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_instead",
@@ -8248,9 +8828,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_bill",
@@ -8261,9 +8842,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_catch",
@@ -8274,9 +8856,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_tend",
@@ -8287,9 +8870,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_account",
@@ -8300,9 +8884,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_statement",
@@ -8313,9 +8898,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_board",
@@ -8326,9 +8912,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_summer",
@@ -8339,9 +8926,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_text",
@@ -8352,9 +8940,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_brother",
@@ -8365,9 +8954,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_fairly",
@@ -8378,9 +8968,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_holiday",
@@ -8391,9 +8982,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_dinner",
@@ -8404,9 +8996,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_fund",
@@ -8417,9 +9010,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_sister",
@@ -8430,9 +9024,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_noise",
@@ -8443,9 +9038,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_push",
@@ -8456,9 +9052,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_accept",
@@ -8469,9 +9066,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_police",
@@ -8482,9 +9080,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_kill",
@@ -8495,9 +9094,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_travel",
@@ -8508,9 +9108,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_explain",
@@ -8521,9 +9122,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_movie",
@@ -8534,9 +9136,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_hair",
@@ -8547,9 +9150,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_specific",
@@ -8560,9 +9164,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_tea",
@@ -8573,9 +9178,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_hate",
@@ -8586,9 +9192,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_center",
@@ -8599,9 +9206,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_degree",
@@ -8612,9 +9220,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_choose",
@@ -8625,9 +9234,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_research",
@@ -8638,9 +9248,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_body",
@@ -8651,9 +9262,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_rule",
@@ -8664,9 +9276,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_produce",
@@ -8677,9 +9290,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_size",
@@ -8690,9 +9304,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_ahead",
@@ -8703,9 +9318,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_fill",
@@ -8716,9 +9332,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_extra",
@@ -8729,9 +9346,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_value",
@@ -8742,9 +9360,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_bag",
@@ -8755,9 +9374,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_stage",
@@ -8768,9 +9388,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_eye",
@@ -8781,9 +9402,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_window",
@@ -8794,9 +9416,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_park",
@@ -8807,9 +9430,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_hot",
@@ -8820,9 +9444,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_document",
@@ -8833,9 +9458,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_relate",
@@ -8846,9 +9472,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_several",
@@ -8859,9 +9486,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_itself",
@@ -8872,9 +9500,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_evening",
@@ -8885,9 +9514,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_product",
@@ -8898,9 +9528,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_wonderful",
@@ -8911,9 +9542,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_relationship",
@@ -8924,9 +9556,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_floor",
@@ -8937,9 +9570,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_hospital",
@@ -8950,9 +9584,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_plus",
@@ -8963,9 +9598,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_quick",
@@ -8976,9 +9612,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_lady",
@@ -8989,9 +9626,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_mile",
@@ -9002,9 +9640,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_aware",
@@ -9015,9 +9654,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_contact",
@@ -9028,9 +9668,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_single",
@@ -9041,9 +9682,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_copy",
@@ -9054,9 +9696,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_effort",
@@ -9067,9 +9710,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_trade",
@@ -9080,9 +9724,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_review",
@@ -9093,9 +9738,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_sale",
@@ -9106,9 +9752,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_totally",
@@ -9119,9 +9766,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_therefore",
@@ -9132,9 +9780,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_air",
@@ -9145,9 +9794,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_church",
@@ -9158,9 +9808,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_visit",
@@ -9171,9 +9822,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_awful",
@@ -9184,9 +9836,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_action",
@@ -9197,9 +9850,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_completely",
@@ -9210,9 +9864,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_affect",
@@ -9223,9 +9878,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_cheap",
@@ -9236,9 +9892,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_street",
@@ -9249,9 +9906,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_receive",
@@ -9262,9 +9920,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_require",
@@ -9275,9 +9934,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_red",
@@ -9288,9 +9948,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_focus",
@@ -9301,9 +9962,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_surprise",
@@ -9314,9 +9976,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_apply",
@@ -9327,9 +9990,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_correct",
@@ -9340,9 +10004,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_various",
@@ -9353,9 +10018,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_bet",
@@ -9366,9 +10032,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_purpose",
@@ -9379,9 +10046,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_normally",
@@ -9392,9 +10060,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_create",
@@ -9405,9 +10074,10 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   },
   {
     "id": "en_bus",
@@ -9418,8 +10088,9 @@
     "cefr_est": null,
     "topic_tags": [
       "ngsl-s",
-      "spoken-mvp"
+      "spoken-mvp",
+      "ecdict-mit"
     ],
-    "enrichment_status": "pending"
+    "enrichment_status": "ready"
   }
 ]

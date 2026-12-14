@@ -97,6 +97,14 @@ function lemmaId(lemma: string): string {
   return `en_${safe}`;
 }
 
+function licenseNote(enr: Enrichment | undefined): string {
+  const fromEcdict = enr?.tags?.includes("ecdict-mit") === true;
+  if (fromEcdict) {
+    return "lemma from NGSL-Spoken 1.2 (CC BY-SA 4.0 Browne & Culligan); Chinese gloss and IPA from ECDICT (MIT, Linwei); English gloss from NGSL-S";
+  }
+  return "lemma from NGSL-Spoken 1.2 (CC BY-SA 4.0 Browne & Culligan); enrichment © Echo Shards";
+}
+
 function senseId(lemma: string): string {
   return `${lemmaId(lemma)}__s1`;
 }
@@ -214,12 +222,11 @@ function main(): void {
       example_sentence_zh: enr?.example_sentence_zh ?? null,
       collocations: enr?.collocations ?? [],
       tags: enr?.tags ?? ["ngsl-s", "spoken-mvp"],
-      cefr: enr?.cefr ?? null,
+      cefr: enr?.cefr || undefined,
       freq_rank,
       enrichment_status,
       source_pack_id: PACK_ID,
-      license_note:
-        "lemma from NGSL-Spoken 1.2 (CC BY-SA 4.0 Browne & Culligan); enrichment © Echo Shards",
+      license_note: licenseNote(enr),
     });
 
     // 001-compatible seed: keep required strings with placeholders when pending
@@ -234,7 +241,7 @@ function main(): void {
       example_sentence_zh: enr?.example_sentence_zh ?? "",
       collocations: enr?.collocations ?? [],
       tags: enr?.tags ?? ["ngsl-s", "spoken-mvp"],
-      cefr: enr?.cefr ?? null,
+      cefr: enr?.cefr || undefined,
       freq_rank,
       lang: "en",
       l1: "zh",
@@ -242,9 +249,7 @@ function main(): void {
       enrichment_status,
       source_pack_id: PACK_ID,
       gloss_en,
-      license_note:
-        "lemma from NGSL-Spoken 1.2 (CC BY-SA 4.0); enrichment status=" +
-        enrichment_status,
+      license_note: `${licenseNote(enr)}; enrichment status=${enrichment_status}`,
     });
   });
 
