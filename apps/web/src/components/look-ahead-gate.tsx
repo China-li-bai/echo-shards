@@ -8,7 +8,7 @@ import type { LookCard } from "@/lib/content";
 import { DAY_PLAN_STORAGE_KEY } from "@/lib/camp-progress-local";
 import { hasPracticeLogs } from "@/lib/learner-practice-local";
 import { useSessionHotkeys } from "@/lib/use-session-hotkeys";
-import { SessionProgressBar } from "@/components/session-progress-bar";
+import { ImmersiveSessionChrome } from "@/components/session-progress-bar";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -145,7 +145,7 @@ export function LookAheadGate({ cards }: { cards: LookCard[] }) {
           <Badge variant="secondary">日课</Badge>
           <CardTitle className="font-display text-2xl">先看一眼</CardTitle>
           <CardDescription>
-            今天还没有可看的词。先回日课安排今天的练习。
+            先去日课安排今天的练习。
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -159,16 +159,11 @@ export function LookAheadGate({ cards }: { cards: LookCard[] }) {
 
   return (
     <div className="flex flex-col gap-4">
-      <div className="flex items-center justify-between gap-3">
-        <Link
-          href="/"
-          className="text-sm text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
-        >
-          退出
-        </Link>
-        <span className="text-sm text-muted-foreground">{progressLabel}</span>
-      </div>
-      <SessionProgressBar stage={1} current={Math.min(index + 1, activeCards.length)} total={activeCards.length} />
+      <ImmersiveSessionChrome
+        stage={1}
+        current={Math.min(index + 1, activeCards.length)}
+        total={activeCards.length}
+      />
 
       <Card className="tide-stage realm-meaning overflow-hidden border-primary/20">
         <CardHeader className="gap-3 pb-3">
@@ -197,53 +192,37 @@ export function LookAheadGate({ cards }: { cards: LookCard[] }) {
                 ) : null}
               </div>
               <div className="flex flex-wrap items-center gap-2">
-                <Button type="button" variant="outline" onClick={playWord}>
+                <Button type="button" variant="outline" className="min-h-11" onClick={playWord}>
                   播音
                 </Button>
                 <Button
                   type="button"
                   variant={slow ? "secondary" : "outline"}
+                  className="min-h-11"
                   onClick={() => setSlow((value) => !value)}
                 >
                   0.8x 慢速
                 </Button>
               </div>
-              <div className="flex flex-col items-start gap-3">
-                <Button type="button" size="lg" className="h-11! px-4" onClick={goNext}>
+              <div className="flex flex-col items-stretch gap-3 sm:items-start">
+                <Button type="button" size="lg" className="h-12 w-full px-4 sm:w-auto" onClick={goNext}>
                   下一个
                 </Button>
                 {canSkip ? (
-                  <Button type="button" variant="outline" onClick={goReview}>
+                  <Button type="button" variant="ghost" className="min-h-11 w-full sm:w-auto" onClick={goReview}>
                     已经练过 · 直接回忆
                   </Button>
                 ) : null}
-                <Link
-                  href="/day"
-                  className="text-sm text-muted-foreground underline underline-offset-4 hover:text-foreground"
-                >
-                  回日课
-                </Link>
               </div>
             </>
           ) : (
-            <div className="flex flex-col items-start gap-3">
+            <div className="flex flex-col items-stretch gap-3 sm:items-start">
               <p className="text-base text-muted-foreground">
                 本轮 {activeCards.length} 个词都看过了。接下来试着写出中文义。
               </p>
-              <Button type="button" size="lg" className="h-11! px-4" onClick={goReview}>
+              <Button type="button" size="lg" className="h-12 w-full px-4 sm:w-auto" onClick={goReview}>
                 看过了，试着写意思
               </Button>
-              {canSkip ? (
-                <Button type="button" variant="outline" onClick={goReview}>
-                  已经练过 · 直接回忆
-                </Button>
-              ) : null}
-              <Link
-                href="/day"
-                className="text-sm text-muted-foreground underline underline-offset-4 hover:text-foreground"
-              >
-                回日课
-              </Link>
             </div>
           )}
         </CardContent>

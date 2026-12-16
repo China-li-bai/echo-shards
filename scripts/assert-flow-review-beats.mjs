@@ -102,7 +102,10 @@ section("daily cue presets and cap", () => {
 section("review source contracts", () => {
   const review = read("components/review-session.tsx");
   const campSteps = read("components/camp-today-steps.tsx");
-  check(review.includes("SessionProgressBar"), "review mounts SessionProgressBar");
+  check(
+    review.includes("SessionProgressBar") || review.includes("ImmersiveSessionChrome"),
+    "review mounts SessionProgressBar",
+  );
   check(review.includes("sessionStageForPhase"), "review maps phase to stage");
   check(review.includes("useSessionHotkeys"), "review uses session hotkeys");
   check(review.includes("用这个词写一句"), "sentence prompt stays");
@@ -113,7 +116,7 @@ section("review source contracts", () => {
   check(!review.includes("getUserMedia"), "review has no microphone");
   check(review.includes("DAILY_CUE_PRESETS"), "review renders DAILY_CUE_PRESETS chips");
   check(review.includes("DAILY_CUE_DAY_CAP") || review.includes("addDailyCueItem"), "review uses capped cue helper");
-  check(review.includes("保存并回营地"), "summary can return to camp");
+  check(review.includes("回营地"), "summary can return to camp");
   check(campSteps.includes("DAILY_CUE_STORAGE_KEY") || campSteps.includes("daily-cues"), "camp reads daily cues");
   check(campSteps.includes("刚说了一句"), "camp still has spoken check-in");
 });

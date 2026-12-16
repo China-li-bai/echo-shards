@@ -51,12 +51,12 @@ export function CampPracticeCta({
   }
 
   return (
-    <div className="flex shrink-0 flex-col items-start gap-2.5 sm:items-end">
-      <div className="flex flex-wrap items-center gap-2 sm:justify-end">
+    <div className="flex w-full shrink-0 flex-col items-stretch gap-2.5 sm:w-auto sm:items-end">
+      <div className="flex w-full flex-col items-stretch gap-2 sm:w-auto sm:flex-row sm:flex-wrap sm:items-center sm:justify-end">
         <Button
           type="button"
           size="lg"
-          className="h-12 px-7 text-sm font-semibold shadow-[0_2px_8px_rgba(0,106,106,0.22)]"
+          className="h-12 w-full px-7 text-sm font-semibold shadow-[0_2px_8px_rgba(0,106,106,0.22)] sm:w-auto"
           onClick={startPractice}
           disabled={busy}
         >
@@ -64,7 +64,7 @@ export function CampPracticeCta({
         </Button>
         <Link
           href="/day"
-          className="inline-flex h-8 items-center rounded-full px-3 text-xs font-medium text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
+          className="inline-flex min-h-11 items-center justify-center rounded-full px-3 text-xs font-medium text-muted-foreground underline-offset-4 hover:text-foreground hover:underline sm:h-8 sm:min-h-0"
         >
           换一批词
         </Link>
@@ -74,7 +74,7 @@ export function CampPracticeCta({
       </p>
       {lightLoad ? (
         <p className="max-w-[16rem] text-xs text-muted-foreground sm:text-right">
-          今天先轻松复盘几个熟词。
+          今天先再练几个见过的词。
         </p>
       ) : null}
       {bazaarOpen ? (

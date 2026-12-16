@@ -49,8 +49,10 @@
 | C2 | quest_runs / turns | 产出回合与 elicited | 交易所运行时 | 001 + 002 补 |
 | C3 | agent_runs | AI 调用审计 | 各 Agent | **002 新建** |
 | C4 | session_proposals | 日课多提案共创 | Curriculum Director | **002 新建** |
-| C5 | learning_events | 统一事件：intent / grade / must_elicit_hit / abandon | 埋点 | **002 新建** |
+| C5 | learning_events | 统一事件：intent / grade / must_elicit_hit / abandon / meaning_use / daily_cue_* | 埋点 | **002 新建；004 扩 event_type** |
 | C6 | eval_scores | 无 eval 不算 AI-native | Eval Sentinel | **002 新建** |
+| C7 | daily_cues | 日常开口打卡（与 FSRS 分表，日 cap 2） | 总结页场景芯片 / 营地打卡 | **004 新建** |
+| C8 | meaning_use_records | 会用造句（不写 due，meaning_judged 恒 false） | 回忆后写一句 | **004 新建** |
 | **D. 学习者画像** |||||
 | D1 | progress（xp/shards/streak） | 营地进度 | 运行时 | 001 + 002 扩 |
 | D2 | 错误类型计数 | 弱项诊断 | review / quest 聚合 | 002 progress 字段 |

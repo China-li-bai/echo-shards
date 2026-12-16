@@ -16,16 +16,16 @@ export default function LookPage() {
   const cards = getLookCards();
 
   return (
-    <div className="mx-auto flex w-full max-w-3xl flex-col gap-5 px-4 py-10 sm:px-6">
-      <div className="max-w-2xl">
-        <p className="text-sm font-medium tracking-[0.16em] text-primary uppercase">
-          日课
-        </p>
-        <h1 className="font-display mt-2 text-2xl text-balance sm:text-3xl">
-          先看一眼
-        </h1>
-      </div>
-      <Suspense fallback={<p className="text-muted-foreground">正在准备…</p>}>
+    <div className="mx-auto flex w-full max-w-3xl flex-col gap-4 px-4 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:gap-5 sm:px-6 sm:py-10">
+      <Suspense
+        fallback={
+          <div className="flex flex-col gap-3" aria-hidden>
+            <div className="h-10 animate-pulse rounded-xl bg-muted" />
+            <div className="h-56 animate-pulse rounded-3xl bg-muted" />
+            <div className="h-12 animate-pulse rounded-full bg-muted" />
+          </div>
+        }
+      >
         <LookAheadGate cards={cards} />
       </Suspense>
     </div>

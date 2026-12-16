@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "@fontsource/source-sans-3/latin-400.css";
 import "@fontsource/source-sans-3/latin-600.css";
 import "@fontsource/source-sans-3/latin-700.css";
@@ -15,6 +15,24 @@ export const metadata: Metadata = {
   },
   description:
     "先练意思和拼写，再去市集把词用出来。",
+  formatDetection: {
+    telephone: false,
+  },
+  appleWebApp: {
+    capable: true,
+    title: "言灵残片",
+    statusBarStyle: "default",
+  },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#f5faf9" },
+    { media: "(prefers-color-scheme: dark)", color: "#0e1514" },
+  ],
 };
 
 export default function RootLayout({

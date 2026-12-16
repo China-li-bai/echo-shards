@@ -103,7 +103,7 @@ export function DayDesk({ options }: { options: DayLexemeOption[] }) {
       const next = buildProposal(selected, intent);
       setProposal(next);
     } catch (cause) {
-      setError(cause instanceof Error ? cause.message : "提案失败");
+      setError("这次没排上。请再点一次。");
     }
   }
 
@@ -140,7 +140,7 @@ export function DayDesk({ options }: { options: DayLexemeOption[] }) {
       const variant = director.accept(proposal.id, variantId);
       persistAndGo(proposal, variant);
     } catch (cause) {
-      setError(cause instanceof Error ? cause.message : "接受失败");
+      setError("这次没排上。请再点一次「先看一眼」。");
     }
   }
 
@@ -173,7 +173,7 @@ export function DayDesk({ options }: { options: DayLexemeOption[] }) {
       const variant = director.accept(next.id, preferred.id);
       persistAndGo(next, variant);
     } catch (cause) {
-      setError(cause instanceof Error ? cause.message : "接受失败");
+      setError("这次没排上。请再点一次「先看一眼」。");
     } finally {
       setBusy(false);
     }
@@ -187,9 +187,8 @@ export function DayDesk({ options }: { options: DayLexemeOption[] }) {
             <Badge variant="secondary">今日</Badge>
             <Badge variant="outline">{dayId}</Badge>
           </div>
-          <CardTitle className="font-display text-3xl">今日提案</CardTitle>
-          <CardDescription>
-            今天先认识几个词，再试着记起来。同一个词今天只练一面，另一面改天再练。
+          <CardDescription className="text-pretty break-words">
+            今天先认识几个词，再试着记起来。同一个词今天只练一面。
           </CardDescription>
         </CardHeader>
         <CardContent className="flex flex-col gap-4">

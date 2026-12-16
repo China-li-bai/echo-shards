@@ -1,9 +1,9 @@
 # 言灵残片 · 数据库字段字典与 ER
 
-> 迁移：`supabase/migrations/001_text_foundation.sql` + `002_content_and_events.sql`  
+> 迁移：`supabase/migrations/001_text_foundation.sql` → `002_content_and_events.sql` → `003_rls_local_policy.sql` → `004_learner_loop_tables.sql`  
 > 顺序：先见 `docs/data-requirements.md`，再读本字段字典。  
-> 日期：2026-10-25（Asia/Shanghai）  
-> **地位（2026-11-09）**：这两份 SQL 仍是草案。仓库没有 Supabase 客户端，SQL 里没有 RLS。增量列、幂等键和 API 是设计，写在 [evolution-architecture.md](evolution-architecture.md) 第 3 节，不要把它们算进本字典的已有字段。
+> 日期：2026-12-16（Asia/Shanghai）  
+> **地位**：DDL 仍是 Stage 1 账本草案，应用默认走 localStorage。字段与约束以 SQL 为准；`npm run assert:schema-standards` 在 PGlite 上对拍 `information_schema`。003 起有 RLS；004 补日常触发 / 造句表，并扩展 `learning_events.event_type`。云端同步仍未接线。
 
 ## ER（分层）
 
@@ -27,6 +27,10 @@ flowchart LR
   U --> LE[learning_events]
   U --> LM[learner_memory_items]
   U --> P[progress]
+  U --> DC[daily_cues]
+  U --> MU[meaning_use_records]
+  C --> MU
+  LX --> DC
   AR --> ES[eval_scores]
   SB --> LE
   QR --> LE
@@ -37,6 +41,7 @@ flowchart LR
 - **内容包** `content_packs` → **lemma**（+ `lemma_sources` 溯源、`lemma_forms` 变体）→ **sense**（`lexeme_senses`；001 `lexemes` 兼容壳）
 - **cards**：`(user × lexeme/sense × aspect)` FSRS；**LLM 不得改 due**
 - **events**：`review_logs` / `quest_runs` / `agent_runs` / `session_proposals` / `learning_events` / `eval_scores`
+- **开口与会用（与 FSRS 分表）**：`daily_cues`、`meaning_use_records`
 - **memory**：`learner_memory_items` + `progress` 画像字段
 
 ---
@@ -204,7 +209,7 @@ Unique `(lang, lemma)`。
 |------|------|------|------|------|
 | id | uuid | N | gen_random_uuid() | |
 | user_id | uuid | N | — | |
-| event_type | text | N | — | intent / retrieval_grade / must_elicit_hit / abandon … |
+| event_type | text | N | — | 见 004 CHECK：含 `pronunciation_experiment` / `meaning_use` / `daily_cue_added` / `daily_cue_spoken` |
 | session_batch_id | text | Y | null | |
 | quest_run_id | uuid | Y | null | |
 | card_id | text | Y | null | |
@@ -230,6 +235,47 @@ Unique `(lang, lemma)`。
 | created_at | timestamptz | N | now() | |
 | updated_at | timestamptz | N | now() | |
 
+### daily_cues（004）
+
+对应 Stage 0 `echo-shards.daily-cues.v1`。与 `cards` / `quest_runs` 隔离；无 due / grade。
+
+| 字段 | 类型 | Null | 默认 | 说明 |
+|------|------|------|------|------|
+| id | text | N | — | 主键 |
+| user_id | uuid | N | — | FK users |
+| day_id | text | N | — | 上海日历 `YYYY-MM-DD` |
+| lexeme_id | text | N | — | FK lexemes |
+| orthography | text | N | — | 钉选时拼写快照 |
+| gloss_zh | text | N | — | 钉选时中文义快照 |
+| cue | text | N | — | 场景（泡咖啡等） |
+| spoken_count | int | N | 0 | 「刚说了一句」计数；≥0 |
+| created_at | timestamptz | N | now() | |
+
+Unique `(user_id, day_id, cue)`。BEFORE INSERT 触发器将同一学习者同一天限制为 2 条。RLS：本人读写。
+
+### meaning_use_records（004）
+
+对应 Stage 0 `echo-shards.meaning-use.v1`。形匹配造句，不写 FSRS。
+
+| 字段 | 类型 | Null | 默认 | 说明 |
+|------|------|------|------|------|
+| id | text | N | — | 主键 |
+| user_id | uuid | N | — | FK users |
+| card_id | text | N | — | FK cards |
+| lemma | text | N | — | 目标 lemma |
+| forms | jsonb | N | `[]` | 可接受词形 |
+| sentence | text | N | `''` | ≤240 字；跳过可为空 |
+| verdict | text | N | — | basic_pass / basic_fail / not_assessable / skipped |
+| reasons | jsonb | N | `[]` | |
+| learner_note | text | N | `''` | |
+| meaning_judged | bool | N | false | CHECK 恒为 false |
+| semantic_status | text | N | `not_evaluated` | CHECK 恒为该值 |
+| event_type | text | N | `meaning_use` | CHECK 恒为 meaning_use |
+| schema_version | int | N | 1 | |
+| checked_at | timestamptz | N | now() | |
+
+RLS：本人读写，且 `card_id` 必须指向本人卡片。
+
 ### eval_scores
 
 | 字段 | 类型 | Null | 默认 | 说明 |
@@ -247,9 +293,11 @@ Unique `(lang, lemma)`。
 
 ## 迁移应用说明
 
-本阶段可不连云；SQL 为 Postgres/Supabase 草案。本地可用同名字段 SQLite 对照。
+本阶段可不连云；SQL 为 Postgres/Supabase 草案。引擎以 PostgreSQL 为准（CI 用 PGlite 执行 001–004），不把未实测的 SQLite 方言算进契约。
 
 ```bash
-# 有 Supabase CLI 时（示例）
-supabase db reset   # 或按序 apply 001 → 002
+npm run assert:schema-standards   # PGlite 应用 001→004 并对拍 information_schema
+npm run assert:e6a                # 001→003 RLS
+# 有 Supabase CLI 时（示例，不在 CI 执行）
+# supabase db reset
 ```

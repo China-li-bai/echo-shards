@@ -36,7 +36,14 @@ export default async function ReviewPage({
 
   return (
     <ReviewPageShell aspect={aspect}>
-      <Suspense fallback={<p className="text-muted-foreground">正在准备…</p>}>
+      <Suspense
+        fallback={
+          <div className="flex flex-col gap-3" aria-hidden>
+            <div className="h-10 animate-pulse rounded-xl bg-muted" />
+            <div className="h-48 animate-pulse rounded-3xl bg-muted" />
+          </div>
+        }
+      >
         <ReviewSession pools={pools} />
       </Suspense>
     </ReviewPageShell>

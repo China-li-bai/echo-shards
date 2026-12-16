@@ -20,7 +20,10 @@ const lookGate = read("components/look-ahead-gate.tsx");
 const lookPage = read("app/look/page.tsx");
 const header = read("components/site-header.tsx");
 
-check(lookGate.includes("SessionProgressBar"), "look-ahead-gate mounts SessionProgressBar");
+check(
+  lookGate.includes("SessionProgressBar") || lookGate.includes("ImmersiveSessionChrome"),
+  "look-ahead-gate mounts SessionProgressBar",
+);
 check(/stage=\{1\}/.test(lookGate) || /stage=\{1 /.test(lookGate), "look progress lights stage 1");
 check(lookGate.includes("current") && lookGate.includes("total") || lookGate.includes("activeCards.length"), "look progress has current/total");
 

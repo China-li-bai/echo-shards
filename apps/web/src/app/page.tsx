@@ -3,7 +3,7 @@ import { CampPracticeCta } from "@/components/camp-practice-cta";
 import { CampTodaySteps, type CampStep } from "@/components/camp-today-steps";
 import { FormShardWall } from "@/components/form-shard-wall";
 import { Badge } from "@/components/ui/badge";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import {
   getDayLexemeOptions,
   getFloorSummary,
@@ -55,7 +55,7 @@ export default function HomePage() {
   ];
 
   return (
-    <div className="mx-auto flex w-full max-w-5xl flex-col gap-7 px-4 py-8 sm:px-6 sm:py-10">
+    <div className="mx-auto flex w-full max-w-5xl flex-col gap-6 px-4 py-5 sm:gap-7 sm:px-6 sm:py-10">
       <section className="flex flex-col gap-1.5">
         <span className="inline-flex w-fit items-center rounded-full bg-secondary/75 px-3 py-0.5 text-xs font-semibold tracking-wide text-secondary-foreground">
           营地
@@ -74,7 +74,7 @@ export default function HomePage() {
           <CardHeader className="gap-5 sm:flex-row sm:items-center sm:justify-between">
             <div className="space-y-2.5">
               <div className="flex flex-wrap items-center gap-2">
-                <Badge className="realm-badge">今日轨道</Badge>
+                <Badge className="realm-badge">今天</Badge>
                 <span className="inline-flex items-center gap-1.5 text-xs font-medium text-muted-foreground">
                   <span className="realm-dot" aria-hidden />
                   今天先练意思
@@ -83,9 +83,6 @@ export default function HomePage() {
               <CardTitle className="font-display text-2xl text-balance sm:text-3xl">
                 日课 → 潮汐 → 市集
               </CardTitle>
-              <CardDescription className="max-w-lg text-sm leading-relaxed">
-                每次只专攻单一记忆模式，先认意思再间隔提取，最后在市集里把词用出来。
-              </CardDescription>
             </div>
             <CampPracticeCta options={dayOptions} readyIds={autoIds} />
           </CardHeader>

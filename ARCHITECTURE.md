@@ -18,7 +18,7 @@ schedule.
 | `content/quests` | Static quest YAML. |
 | `content/quests/generated` | Echo Broker `draftQuest` JSON (ready lexemes only). |
 | `schemas/quest.schema.json` | JSON Schema aligned with `QuestSchema`. |
-| `supabase/migrations` | Postgres draft. `001` text foundation, `002` content and events. |
+| `supabase/migrations` | Postgres draft. `001` text foundation, `002` content and events, `003` RLS, `004` daily_cues / meaning_use_records. |
 | `scripts/import-ngsl-s.ts` | Rebuilds lexeme JSON from the pack. Does not invent glosses. |
 | `scripts/enrichment-*.ts` | Validate / queue / merge enrichment. Pending stays empty gloss_zh. |
 | `.data/` | Optional file-backed AgentEventLog + progress for CLI demos (gitignored). |

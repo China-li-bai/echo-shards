@@ -53,7 +53,7 @@ import type { PoolId, ReviewPool } from "@/lib/content";
 import { DAY_PLAN_KEY, type AcceptedDayPlan } from "@/components/day-desk";
 import { isLearnerDebug } from "@/lib/learner-debug";
 import { readTodayPracticeHref } from "@/lib/today-practice-href";
-import { SessionProgressBar } from "@/components/session-progress-bar";
+import { ImmersiveSessionChrome } from "@/components/session-progress-bar";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -215,9 +215,10 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
           if (plan.version === 1) {
             dayPlanLog = plan.event_log;
             questId = plan.variant.quest_id ?? questId;
-            setDayNote(
-              `来自日课提案 ${plan.variant.id} · ${plan.intent} · day ${plan.day_id}`,
-            );
+            const count = Array.isArray(plan.variant.lexeme_ids)
+              ? plan.variant.lexeme_ids.length
+              : 0;
+            setDayNote(`来自今天的日课，大约 ${count} 个词。`);
           }
         }
       } catch (err) {
@@ -442,7 +443,7 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
       setPhase("grade");
       persist({ phase: "grade", index, typed, reveal: next });
     } catch (cause) {
-      setError(cause instanceof Error ? cause.message : "对照失败");
+      setError("这次没对上。再写一次，或稍后再试。");
     } finally {
       setBusy(false);
     }
@@ -506,7 +507,7 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
           new EvalSentinel(engine.log).flagPolicyBreach("tide_steward", new SchedulePolicyError(cause.message));
         }
       }
-      setError(result.error ?? "评分没有保存");
+      setError("这次分数没记下。请再点一次：没想起来 / 勉强 / 记得 / 轻松。");
       return;
     }
     if (result.status !== "saved") return;
@@ -641,7 +642,23 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
   }
 
   if (!pool) {
-    return <p className="text-muted-foreground">这一轮还没有能练的词。</p>;
+    return (
+      <Card>
+        <CardHeader>
+          <CardTitle>这一轮还没有能练的词。</CardTitle>
+        </CardHeader>
+        <CardContent>
+          <Button
+            size="lg"
+            className="h-12 w-full sm:w-auto"
+            nativeButton={false}
+            render={<Link href="/day" />}
+          >
+            去日课
+          </Button>
+        </CardContent>
+      </Card>
+    );
   }
 
   if (recordHold) {
@@ -664,15 +681,30 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
     return (
       <Card>
         <CardHeader>
-          <CardTitle>这一轮还没有能练{ASPECT_LABEL[aspect]}的词</CardTitle>
-          <CardDescription>换个词表，或先去日课安排今天的练习。</CardDescription>
+          <CardTitle>这一轮还没有能练的词。</CardTitle>
+          <CardDescription>先去日课认几个词，再来写意思。</CardDescription>
         </CardHeader>
+        <CardContent>
+          <Button
+            size="lg"
+            className="h-12 w-full sm:w-auto"
+            nativeButton={false}
+            render={<Link href="/day" />}
+          >
+            去日课
+          </Button>
+        </CardContent>
       </Card>
     );
   }
 
   if (!engine) {
-    return <p className="text-muted-foreground">正在准备这一潮…</p>;
+    return (
+      <div className="flex flex-col gap-3" aria-hidden>
+        <div className="h-10 animate-pulse rounded-xl bg-muted" />
+        <div className="h-48 animate-pulse rounded-3xl bg-muted" />
+      </div>
+    );
   }
 
   const prompt = filteredPrompts[Math.min(index, filteredPrompts.length - 1)]!;
@@ -701,7 +733,7 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
 
   return (
     <div className="tide-beach flex flex-col gap-5">
-      <SessionProgressBar
+      <ImmersiveSessionChrome
         stage={sessionStageForPhase(phase)}
         current={Math.min(index + 1, Math.max(filteredPrompts.length, 1))}
         total={Math.max(filteredPrompts.length, 1)}
@@ -731,7 +763,7 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
               </Button>
             ))}
             <Button size="sm" variant="outline" nativeButton={false} render={<Link href="/day" />}>
-              日课提案
+              回日课
             </Button>
           </div>
           {dayNote ? <p className="text-sm text-primary">{dayNote}</p> : null}
@@ -760,12 +792,9 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
         <Card>
           <CardHeader>
             <Badge variant="secondary" className="w-fit">
-              意→英主动产出
+              写一句
             </Badge>
             <CardTitle className="font-display text-2xl">用这个词写一句</CardTitle>
-            <CardDescription>
-              先看中文意思，边小声说出口边写一句日常短句，练「想到意思 → 蹦出英文」的通路。
-            </CardDescription>
           </CardHeader>
           <CardContent className="flex flex-col gap-3">
             <div className="rounded-lg border border-border/80 bg-secondary/40 px-4 py-3">
@@ -795,19 +824,25 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
                 meaningUseRef.current?.setText(event.target.value);
                 refreshUse();
               }}
-              placeholder="试着先开口说出来，再写一句简短的日常英文"
+              placeholder="先小声说出这个意思，再写成一句短英文。"
             />
             {useView.note ? <p className="text-sm text-muted-foreground">{useView.note}</p> : null}
-            <div className="flex flex-wrap gap-2">
-              <Button type="button" onClick={submitUse}>
+            <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap">
+              <Button
+                type="button"
+                variant={useView.canContinue ? "outline" : "default"}
+                className="h-12 w-full sm:w-auto"
+                onClick={submitUse}
+              >
                 看一看
               </Button>
-              <Button type="button" variant="outline" onClick={skipUse}>
+              <Button type="button" variant="ghost" className="min-h-11 w-full sm:w-auto" onClick={skipUse}>
                 先跳过
               </Button>
               {useView.canContinue ? (
                 <Button
                   type="button"
+                  className="h-12 w-full sm:w-auto"
                   onClick={() => {
                     setShowUseHint(false);
                     finishUse();
@@ -886,12 +921,9 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
               <p className="text-muted-foreground">写出中文义，再对照。</p>
             ) : (
               <p className="text-muted-foreground">
-                写出文字音标；这一阶段不听录音。
+                先写出读音；这一阶段不听录音。
               </p>
             )}
-            {lastDue && phase === "answer" ? (
-              <p className="text-sm text-muted-foreground">改天再练：{lastDue}</p>
-            ) : null}
             {freshGain ? (
               <p role="status" className="rounded-lg border border-primary/30 bg-secondary/70 px-3 py-2 text-sm">
                 {freshGain}
@@ -904,7 +936,7 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
                   {aspect === "meaning"
                     ? "中文义"
                     : aspect === "phonology_text"
-                      ? "文字音标"
+                      ? "读音"
                       : "拼写"}
                 </label>
                 <Input
@@ -918,13 +950,13 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
                     aspect === "meaning"
                       ? "先写中文义，再对照"
                       : aspect === "phonology_text"
-                        ? "先写 IPA / 音标，再对照"
+                        ? "先写出读音，再对照"
                         : "先写出来，再对照"
                   }
                   className="h-11! text-base"
                 />
                 <div>
-                  <Button type="submit" disabled={busy} className="h-11! px-4">
+                  <Button type="submit" disabled={busy} className="h-12 w-full px-4 sm:w-auto">
                     {busy
                       ? "对照中…"
                       : aspect === "meaning"
@@ -963,9 +995,6 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
                   <p className="mt-1 text-muted-foreground">
                     改天再练：{cardDueLabel}
                   </p>
-                  {lastDue ? (
-                    <p className="mt-1 text-muted-foreground">上一张 · 改天再练：{lastDue}</p>
-                  ) : null}
                 </div>
                 <p className="text-sm text-muted-foreground">
                   你点的等级才算数。
@@ -985,10 +1014,8 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
                         className="h-14! flex-col gap-0"
                         onClick={() => confirmGrade(grade, prompt.card_id)}
                       >
-                        <span>
-                          {zh} · {label.en}
-                        </span>
-                        <span className="text-xs opacity-80">{suggested ? "建议" : ` ${grade}`}</span>
+                        <span>{zh}</span>
+                        {suggested ? <span className="text-xs opacity-80">建议</span> : null}
                       </Button>
                     );
                   })}
@@ -1077,17 +1104,12 @@ function Summary({
             <Badge className="realm-badge w-fit">{freshGain?.split(" · ")[0]}</Badge>
           ) : null}
           <CardTitle className="font-display text-3xl">这一潮过去了</CardTitle>
-          <CardDescription>
-            {freshGain ? `${freshGain}。` : lastDue ? `最后一张 · 改天再练 ${lastDue}。` : ""}
-            {aspectLabel}这一潮走完了；可以去市集把词用出来，或把词绑到日常事物上触发开口。
-          </CardDescription>
+          <CardDescription>可以去市集把这些词用出来。</CardDescription>
         </CardHeader>
-        <CardContent className="flex flex-wrap gap-2">
-          <Button type="button" variant="outline" onClick={onReset}>
-            再练一轮
-          </Button>
+        <CardContent className="flex flex-col gap-2 sm:flex-row sm:flex-wrap">
           <Button
-            variant="outline"
+            size="lg"
+            className="h-12 w-full sm:w-auto"
             nativeButton={false}
             render={
               <Link
@@ -1101,11 +1123,14 @@ function Summary({
           >
             去市集把词用出来
           </Button>
-          <Button variant="ghost" nativeButton={false} render={<Link href="/day" />}>
+          <Button type="button" variant="outline" className="min-h-11 w-full sm:w-auto" onClick={onReset}>
+            再练一轮
+          </Button>
+          <Button variant="ghost" className="min-h-11 w-full sm:w-auto" nativeButton={false} render={<Link href="/day" />}>
             回日课
           </Button>
-          <Button nativeButton={false} render={<Link href="/" />}>
-            保存并回营地
+          <Button variant="link" className="min-h-11 w-full justify-center sm:w-auto" nativeButton={false} render={<Link href="/" />}>
+            回营地
           </Button>
         </CardContent>
       </Card>

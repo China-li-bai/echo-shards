@@ -1,6 +1,6 @@
 /**
  * In-memory stand-in for agent_runs, session_proposals, learning_events, eval_scores.
- * Shape follows supabase/migrations/002_content_and_events.sql. Not a database client.
+ * Shape follows supabase/migrations/002 + 004 event_type. Not a database client.
  */
 
 export type AgentName =
@@ -62,7 +62,10 @@ export type LearningEventType =
   | "session_end"
   | "enrichment_request"
   | "policy_breach"
-  | "pronunciation_experiment";
+  | "pronunciation_experiment"
+  | "meaning_use"
+  | "daily_cue_added"
+  | "daily_cue_spoken";
 
 export interface LearningEventRecord {
   id: string;

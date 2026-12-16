@@ -45,15 +45,18 @@ export function ReviewPageShell({
 
   if (!ready) {
     return (
-      <div className="tide-beach mx-auto flex w-full max-w-3xl flex-col gap-5 px-4 py-10 sm:px-6">
-        <p className="text-muted-foreground">正在准备…</p>
+      <div className="tide-beach mx-auto flex w-full max-w-3xl flex-col gap-4 px-4 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:gap-5 sm:px-6 sm:py-10">
+        <div className="flex flex-col gap-3" aria-hidden>
+          <div className="h-10 animate-pulse rounded-xl bg-muted" />
+          <div className="h-48 animate-pulse rounded-3xl bg-muted" />
+        </div>
       </div>
     );
   }
 
   if (!hasPlan) {
     return (
-      <div className="tide-beach mx-auto flex w-full max-w-3xl flex-col gap-5 px-4 py-10 sm:px-6">
+      <div className="tide-beach mx-auto flex w-full max-w-3xl flex-col gap-4 px-4 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:gap-5 sm:px-6 sm:py-10">
         <div className="max-w-2xl">
           <p className="text-sm font-medium tracking-[0.16em] text-primary uppercase">
             今天
@@ -81,7 +84,7 @@ export function ReviewPageShell({
   }
 
   return (
-    <div className="tide-beach mx-auto flex w-full max-w-3xl flex-col gap-5 px-4 py-10 sm:px-6">
+    <div className="tide-beach mx-auto flex w-full max-w-3xl flex-col gap-4 px-4 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:gap-5 sm:px-6 sm:py-10">
       <div className="max-w-2xl">
         <p className="text-sm font-medium tracking-[0.16em] text-primary uppercase">
           {reviewShellEyebrow(hasLogs, ASPECT_LABEL[aspect])}
