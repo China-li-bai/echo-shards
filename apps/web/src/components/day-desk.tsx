@@ -13,6 +13,7 @@ import {
   type ProposalRecord,
 } from "@echo-shards/core";
 import type { DayLexemeOption } from "@/lib/content";
+import { type AcceptedDayPlan } from "@/lib/assemble-day-plan";
 import { isLearnerDebug } from "@/lib/learner-debug";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -23,15 +24,7 @@ const DAY_PLAN_KEY = "echo-shards.day-plan.v1";
 const DEFAULT_INTENT = "今天先练意思";
 const DEFAULT_QUEST_ID = "echo-bazaar-info-gap-01";
 
-export interface AcceptedDayPlan {
-  version: 1;
-  day_id: string;
-  intent: string;
-  proposal_id: string;
-  variant: PlanVariant;
-  accepted_at: string;
-  event_log: ReturnType<AgentEventLog["snapshot"]>;
-}
+export type { AcceptedDayPlan };
 
 export function DayDesk({ options }: { options: DayLexemeOption[] }) {
   const router = useRouter();

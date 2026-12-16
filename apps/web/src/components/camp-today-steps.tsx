@@ -2,20 +2,13 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { dayIdShanghai } from "@echo-shards/core";
 import { hasFirstMeaningSuccess } from "@/lib/learner-practice-local";
-
-const DAILY_CUE_STORAGE_KEY = "echo-shards.daily-cues.v1";
-
-interface DailyCueItem {
-  id: string;
-  day_id: string;
-  lexeme_id: string;
-  orthography: string;
-  gloss_zh: string;
-  cue: string;
-  spoken_count: number;
-}
+import {
+  type DailyCueItem,
+  markDailyCueSpoken,
+  todayDailyCues,
+} from "@/lib/daily-cues";
+import { Button } from "@/components/ui/button";
 
 export interface CampStep {
   n: string;
@@ -37,32 +30,13 @@ export function CampTodaySteps({ steps }: { steps: readonly CampStep[] }) {
 
   useEffect(() => {
     setUnlocked(hasFirstMeaningSuccess());
-    try {
-      const raw = localStorage.getItem(DAILY_CUE_STORAGE_KEY);
-      if (!raw) return;
-      const parsed = JSON.parse(raw) as { version?: number; items?: DailyCueItem[] };
-      const today = dayIdShanghai();
-      if (parsed.version === 1 && Array.isArray(parsed.items)) {
-        setCues(parsed.items.filter((item) => item.day_id === today));
-      }
-    } catch {
-      // ignore malformed local daily cues
-    }
+    if (typeof localStorage === "undefined") return;
+    setCues(todayDailyCues(localStorage));
   }, []);
 
   function markSpoken(id: string) {
-    const updated = cues.map((item) =>
-      item.id === id ? { ...item, spoken_count: item.spoken_count + 1 } : item,
-    );
-    setCues(updated);
-    try {
-      localStorage.setItem(
-        DAILY_CUE_STORAGE_KEY,
-        JSON.stringify({ version: 1, items: updated }),
-      );
-    } catch {
-      // ignore quota errors
-    }
+    if (typeof localStorage === "undefined") return;
+    setCues(markDailyCueSpoken(localStorage, id));
   }
 
   const open = unlocked === true;
@@ -144,13 +118,14 @@ export function CampTodaySteps({ steps }: { steps: readonly CampStep[] }) {
                   当 <strong>{item.cue}</strong> → 用 <strong>{item.orthography}</strong>
                   {item.gloss_zh ? `（${item.gloss_zh.split("；")[0]}）` : ""} 说一句
                 </span>
-                <button
+                <Button
                   type="button"
+                  size="sm"
+                  variant="outline"
                   onClick={() => markSpoken(item.id)}
-                  className="rounded-full bg-card px-3 py-1 text-xs font-medium text-primary shadow-[0_1px_2px_rgba(0,32,32,0.08)] transition-colors hover:bg-primary hover:text-primary-foreground"
                 >
                   刚说了一句{item.spoken_count > 0 ? ` (${item.spoken_count})` : ""}
-                </button>
+                </Button>
               </li>
             ))}
           </ul>

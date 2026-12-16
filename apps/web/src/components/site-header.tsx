@@ -35,6 +35,7 @@ function isActive(pathname: string, href: string) {
 
 export function SiteHeader() {
   const pathname = usePathname();
+  const immersive = pathname === "/look" || pathname.startsWith("/review");
   const workshopActive = WORKSHOP.some((link) => isActive(pathname, link.href));
   /** null = SSR/hydration pending; default locked to avoid flashing full nav on cold start */
   const [unlocked, setUnlocked] = useState<boolean | null>(null);
@@ -45,6 +46,8 @@ export function SiteHeader() {
 
   const navReady = unlocked !== null;
   const showDeferred = unlocked === true;
+
+  if (immersive) return null;
 
   return (
     <header className="sticky top-0 z-20 border-b border-border/50 bg-background/85 backdrop-blur-md">

@@ -2,33 +2,81 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
+import type { DayLexemeOption } from "@/lib/content";
+import {
+  LIGHT_LOAD_DUE_THRESHOLD,
+  assembleTodayDayPlan,
+  dueMeaningFromStorage,
+} from "@/lib/assemble-day-plan";
 import { hasFirstMeaningSuccess } from "@/lib/learner-practice-local";
-import { readTodayPracticeHref } from "@/lib/today-practice-href";
+import { Button } from "@/components/ui/button";
 
 /** Camp primary CTA: one solid button; bazaar gated until first meaning success (PR7). */
-export function CampPracticeCta() {
-  const [href, setHref] = useState("/day");
+export function CampPracticeCta({
+  options,
+  readyIds,
+}: {
+  options: DayLexemeOption[];
+  readyIds: string[];
+}) {
+  const router = useRouter();
   /** null = hydration pending; default locked (cold-start safe). */
   const [unlocked, setUnlocked] = useState<boolean | null>(null);
+  const [lightLoad, setLightLoad] = useState(false);
+  const [busy, setBusy] = useState(false);
 
   useEffect(() => {
-    setHref(readTodayPracticeHref());
     setUnlocked(hasFirstMeaningSuccess());
+    setLightLoad(dueMeaningFromStorage(localStorage).length > LIGHT_LOAD_DUE_THRESHOLD);
   }, []);
 
   const bazaarOpen = unlocked === true;
 
+  function startPractice() {
+    if (busy) return;
+    setBusy(true);
+    try {
+      const result = assembleTodayDayPlan({
+        storage: localStorage,
+        options,
+        readyIds,
+      });
+      router.push(result.lookHref);
+    } catch {
+      router.push("/day");
+    } finally {
+      setBusy(false);
+    }
+  }
+
   return (
     <div className="flex shrink-0 flex-col items-start gap-2.5 sm:items-end">
-      <Link
-        href={href}
-        className="inline-flex h-12 items-center justify-center rounded-full bg-primary px-7 text-sm font-semibold text-primary-foreground shadow-[0_2px_8px_rgba(0,106,106,0.22)] transition-all duration-200 ease-[cubic-bezier(0.2,0,0,1)] hover:bg-primary/92 hover:shadow-[0_4px_14px_rgba(0,106,106,0.28)] active:scale-[0.98]"
-      >
-        开始今天的练习
-      </Link>
+      <div className="flex flex-wrap items-center gap-2 sm:justify-end">
+        <Button
+          type="button"
+          size="lg"
+          className="h-12 px-7 text-sm font-semibold shadow-[0_2px_8px_rgba(0,106,106,0.22)]"
+          onClick={startPractice}
+          disabled={busy}
+        >
+          开始今天的练习
+        </Button>
+        <Link
+          href="/day"
+          className="inline-flex h-8 items-center rounded-full px-3 text-xs font-medium text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
+        >
+          换一批词
+        </Link>
+      </div>
       <p className="max-w-[16rem] text-xs text-muted-foreground sm:text-right">
         先认识几个词，再试着记起来。
       </p>
+      {lightLoad ? (
+        <p className="max-w-[16rem] text-xs text-muted-foreground sm:text-right">
+          今天先轻松复盘几个熟词。
+        </p>
+      ) : null}
       {bazaarOpen ? (
         <div className="flex flex-col items-start gap-0.5 sm:items-end">
           <Link

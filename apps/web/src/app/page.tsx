@@ -16,11 +16,17 @@ export default function HomePage() {
   const floor = getFloorSummary();
   const quest = getQuest();
   const { counts, meta } = floor;
+  const dayOptions = getDayLexemeOptions();
+  const readyIds = getLexemeRows()
+    .filter((row) => row.enrichment_status === "ready")
+    .sort((a, b) => (a.freq_rank ?? 99_999) - (b.freq_rank ?? 99_999))
+    .map((row) => row.id);
+  const autoIds = readyIds.length > 0 ? readyIds : dayOptions.map((row) => row.id);
   const labels: Record<string, string> = {};
   for (const row of getLexemeRows()) {
     labels[row.id] = row.lemma;
   }
-  for (const row of getDayLexemeOptions()) {
+  for (const row of dayOptions) {
     labels[row.id] = row.orthography;
   }
   const questTargetsById: Record<string, string[]> = {};
@@ -81,7 +87,7 @@ export default function HomePage() {
                 每次只专攻单一记忆模式，先认意思再间隔提取，最后在市集里把词用出来。
               </CardDescription>
             </div>
-            <CampPracticeCta />
+            <CampPracticeCta options={dayOptions} readyIds={autoIds} />
           </CardHeader>
           <CardContent className="pt-0">
             {/* PR2: 步骤条降为次文；PR7: 潮汐/市集首成功前灰态 */}

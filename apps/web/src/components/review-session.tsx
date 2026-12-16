@@ -13,7 +13,6 @@ import {
   apprenticeNoteAfterGrade,
   composeBatchWhyDebug,
   composeLearnerBatchWhy,
-  dayIdShanghai,
   defaultIncludePhonology,
   deriveAspectUnlockState,
   formatDueShanghai,
@@ -38,10 +37,23 @@ import {
   normalizeRoundPhase,
   type MeaningUseStep,
 } from "@/lib/meaning-use-step";
+import {
+  sessionStageForPhase,
+  useSessionHotkeys,
+} from "@/lib/use-session-hotkeys";
+import {
+  DAILY_CUE_DAY_CAP,
+  DAILY_CUE_PRESETS,
+  addDailyCueItem,
+  markDailyCueSpoken,
+  todayDailyCues,
+  type DailyCueItem,
+} from "@/lib/daily-cues";
 import type { PoolId, ReviewPool } from "@/lib/content";
 import { DAY_PLAN_KEY, type AcceptedDayPlan } from "@/components/day-desk";
 import { isLearnerDebug } from "@/lib/learner-debug";
 import { readTodayPracticeHref } from "@/lib/today-practice-href";
+import { SessionProgressBar } from "@/components/session-progress-bar";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -152,6 +164,8 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
   }
   const phaseRef = useRef<Phase>("answer");
   phaseRef.current = phase;
+  const busyRef = useRef(false);
+  busyRef.current = busy;
   const useSubmitRef = useRef<() => void>(() => {});
   const [useView, setUseView] = useState({
     mode: "hidden" as "hidden" | "draft" | "done",
@@ -415,9 +429,9 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
     });
   }
 
-  async function onCheck(event: React.FormEvent) {
-    event.preventDefault();
-    if (!pool || busy) return;
+  async function checkAnswer() {
+    if (!pool || busyRef.current) return;
+    if (phaseRef.current !== "answer") return;
     const prompt = filteredPrompts[index];
     if (!prompt) return;
     setBusy(true);
@@ -432,6 +446,11 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
     } finally {
       setBusy(false);
     }
+  }
+
+  async function onCheck(event: React.FormEvent) {
+    event.preventDefault();
+    await checkAnswer();
   }
 
   function confirmGrade(grade: Grade, clickedCardId: string) {
@@ -574,29 +593,26 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
   }
   useSubmitRef.current = submitUse;
 
-  useEffect(() => {
-    const onKey = (event: KeyboardEvent) => {
+  useSessionHotkeys({
+    enabled: Boolean(engine && pool),
+    onSpace: () => {
+      if (phaseRef.current === "answer") void checkAnswer();
+    },
+    onEnter: () => {
       if (phaseRef.current === "use") {
-        if (meaningUseKeyAction(event.key) === "submit") {
-          event.preventDefault();
-          useSubmitRef.current();
-        }
+        if (meaningUseKeyAction("Enter") === "submit") useSubmitRef.current();
         return;
       }
+      if (phaseRef.current === "answer") void checkAnswer();
+    },
+    onGrade: (grade) => {
+      const mapped = gradeFromHotkey(String(grade));
+      if (!mapped) return;
       const current = gradingRef.current;
       if (!current.enabled || !current.cardId) return;
-      const target = event.target;
-      if (target instanceof HTMLElement && (target.tagName === "INPUT" || target.tagName === "TEXTAREA")) {
-        return;
-      }
-      const keyGrade = gradeFromHotkey(event.key);
-      if (!keyGrade) return;
-      event.preventDefault();
-      confirmGradeRef.current(keyGrade, current.cardId);
-    };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, []);
+      confirmGradeRef.current(mapped, current.cardId);
+    },
+  });
 
   useEffect(() => {
     if (phase !== "use" || !meaningUseRef.current || !pool) return;
@@ -685,6 +701,11 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
 
   return (
     <div className="tide-beach flex flex-col gap-5">
+      <SessionProgressBar
+        stage={sessionStageForPhase(phase)}
+        current={Math.min(index + 1, Math.max(filteredPrompts.length, 1))}
+        total={Math.max(filteredPrompts.length, 1)}
+      />
       <details className="group rounded-lg border border-border/70 bg-card/40 open:bg-card/70">
         <summary className="flex cursor-pointer list-none items-center justify-between gap-2 px-3 py-2 text-sm text-muted-foreground [&::-webkit-details-marker]:hidden">
           <span>本轮来源</span>
@@ -1007,45 +1028,6 @@ export function ReviewSession({ pools }: { pools: ReviewPool[] }) {
   );
 }
 
-const DAILY_CUE_STORAGE_KEY = "echo-shards.daily-cues.v1";
-const DAILY_CUE_PRESETS = [
-  "倒水 / 拿水杯时",
-  "等电梯 / 上下楼时",
-  "打开电脑 / 解锁手机时",
-  "买咖啡 / 点餐时",
-  "开会 / 汇报前",
-] as const;
-
-interface DailyCueItem {
-  id: string;
-  day_id: string;
-  lexeme_id: string;
-  orthography: string;
-  gloss_zh: string;
-  cue: string;
-  spoken_count: number;
-}
-
-function loadDailyCues(): DailyCueItem[] {
-  try {
-    const raw = localStorage.getItem(DAILY_CUE_STORAGE_KEY);
-    if (!raw) return [];
-    const parsed = JSON.parse(raw) as { version?: number; items?: DailyCueItem[] };
-    if (parsed.version !== 1 || !Array.isArray(parsed.items)) return [];
-    return parsed.items;
-  } catch {
-    return [];
-  }
-}
-
-function saveDailyCues(items: DailyCueItem[]): void {
-  try {
-    localStorage.setItem(DAILY_CUE_STORAGE_KEY, JSON.stringify({ version: 1, items }));
-  } catch {
-    // ignore storage quota errors
-  }
-}
-
 function Summary({
   engine,
   lastDue,
@@ -1064,40 +1046,27 @@ function Summary({
   const cards = engine.tide.allCards();
   const aspectLabel = ASPECT_LABEL[engine.aspect];
   const forgeOpen = Boolean(freshGain?.includes("开练"));
-  const today = useMemo(() => dayIdShanghai(), []);
   const [selectedWordId, setSelectedWordId] = useState(batchWords[0]?.id ?? "");
-  const [cueText, setCueText] = useState<string>(DAILY_CUE_PRESETS[0]);
   const [cues, setCues] = useState<DailyCueItem[]>(() =>
-    typeof localStorage !== "undefined"
-      ? loadDailyCues().filter((item) => item.day_id === today)
-      : [],
+    typeof localStorage !== "undefined" ? todayDailyCues(localStorage) : [],
   );
 
-  function addDailyCue() {
+  function bindCue(cue: string) {
     const target = batchWords.find((w) => w.id === selectedWordId) ?? batchWords[0];
-    const cleanCue = cueText.trim();
-    if (!target || !cleanCue) return;
-    const all = loadDailyCues().filter((item) => item.day_id === today);
-    const nextItem: DailyCueItem = {
-      id: `${today}:${target.id}:${Date.now()}`,
-      day_id: today,
+    if (!target || typeof localStorage === "undefined") return;
+    const result = addDailyCueItem({
+      storage: localStorage,
       lexeme_id: target.id,
       orthography: target.orthography,
       gloss_zh: target.gloss_zh,
-      cue: cleanCue,
-      spoken_count: 0,
-    };
-    const updated = [...all, nextItem];
-    saveDailyCues(updated);
-    setCues(updated);
+      cue,
+    });
+    setCues(result.items);
   }
 
   function markCueSpoken(id: string) {
-    const updated = cues.map((item) =>
-      item.id === id ? { ...item, spoken_count: item.spoken_count + 1 } : item,
-    );
-    saveDailyCues(updated);
-    setCues(updated);
+    if (typeof localStorage === "undefined") return;
+    setCues(markDailyCueSpoken(localStorage, id));
   }
 
   return (
@@ -1114,7 +1083,7 @@ function Summary({
           </CardDescription>
         </CardHeader>
         <CardContent className="flex flex-wrap gap-2">
-          <Button type="button" onClick={onReset}>
+          <Button type="button" variant="outline" onClick={onReset}>
             再练一轮
           </Button>
           <Button
@@ -1135,6 +1104,9 @@ function Summary({
           <Button variant="ghost" nativeButton={false} render={<Link href="/day" />}>
             回日课
           </Button>
+          <Button nativeButton={false} render={<Link href="/" />}>
+            保存并回营地
+          </Button>
         </CardContent>
       </Card>
 
@@ -1142,11 +1114,11 @@ function Summary({
         <Card>
           <CardHeader>
             <Badge variant="secondary" className="w-fit">
-              日常触发 · If-Then
+              选 1 个日常触发场景
             </Badge>
-            <CardTitle className="font-display text-xl">绑定日常事物，看到就开口</CardTitle>
+            <CardTitle className="font-display text-xl">看到这事，就开口说这个词</CardTitle>
             <CardDescription>
-              挑 1 个今天的词，绑到今天必然会碰到的事物或动作上。生活里触发开口不改下次复习时间。
+              今天先绑 1–2 个。点一下场景就会记住。
             </CardDescription>
           </CardHeader>
           <CardContent className="flex flex-col gap-3">
@@ -1165,28 +1137,30 @@ function Summary({
               ))}
             </div>
             <div className="flex flex-wrap gap-1.5">
-              {DAILY_CUE_PRESETS.map((preset) => (
-                <Button
-                  key={preset}
-                  type="button"
-                  size="sm"
-                  variant={cueText === preset ? "secondary" : "ghost"}
-                  onClick={() => setCueText(preset)}
-                >
-                  {preset}
-                </Button>
-              ))}
+              {DAILY_CUE_PRESETS.map((preset) => {
+                const selected = cues.some((item) => item.cue === preset);
+                return (
+                  <Button
+                    key={preset}
+                    type="button"
+                    size="sm"
+                    variant={selected ? "secondary" : "outline"}
+                    disabled={cues.length >= DAILY_CUE_DAY_CAP && !selected}
+                    onClick={() => bindCue(preset)}
+                  >
+                    {preset}
+                  </Button>
+                );
+              })}
             </div>
-            <div className="flex flex-col gap-2 sm:flex-row">
-              <Input
-                value={cueText}
-                onChange={(event) => setCueText(event.target.value)}
-                placeholder="例如：看到桌上的水杯 / 等电梯时"
-              />
-              <Button type="button" onClick={addDailyCue}>
-                绑定触发
-              </Button>
-            </div>
+            {cues[0] ? (
+              <p className="rounded-lg bg-muted px-3 py-2 text-sm text-muted-foreground">
+                如果{cues[0].cue}，就说 {cues[0].orthography}
+              </p>
+            ) : null}
+            {cues.length >= DAILY_CUE_DAY_CAP ? (
+              <p className="text-xs text-muted-foreground">今天已经绑了 2 个，先用这些。</p>
+            ) : null}
             {cues.length > 0 ? (
               <ul className="flex flex-col gap-2 border-t border-border/70 pt-3">
                 {cues.map((item) => (
